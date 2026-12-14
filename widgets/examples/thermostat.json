@@ -1,0 +1,931 @@
+{
+ "schema": 2,
+ "meta": {
+  "name": "Thermostat",
+  "collection": "studio-design",
+  "category": "climate",
+  "icon": "mdi:thermostat",
+  "description": "A premium thermostat: a dial face with the target on a 10–30° scale, cool and warm arcs, a heat / cool switch, schedule pills and two information blocks."
+ },
+ "canvas": {
+  "w": 298,
+  "h": 530,
+  "minScale": 60
+ },
+ "slots": [
+  {
+   "id": "s7e000001",
+   "label": "Thermostat",
+   "family": "climate",
+   "preview": "climate.demo_living"
+  }
+ ],
+ "properties": [
+  {
+   "id": "p7e100001",
+   "name": "Target temperature",
+   "group": "s7e000001",
+   "read": "derived",
+   "attribute": "target_temperature"
+  },
+  {
+   "id": "p7e100002",
+   "name": "Mode",
+   "group": "s7e000001",
+   "read": "state"
+  },
+  {
+   "id": "p7e100003",
+   "name": "Action",
+   "group": "s7e000001",
+   "read": "derived",
+   "attribute": "hvac_action"
+  }
+ ],
+ "settings": [
+  {
+   "id": "k7e200001",
+   "label": "Title",
+   "component": "text-1",
+   "key": "text"
+  },
+  {
+   "id": "k7e200002",
+   "label": "From time",
+   "component": "text-2",
+   "key": "text"
+  },
+  {
+   "id": "k7e200003",
+   "label": "Until time",
+   "component": "text-4",
+   "key": "text"
+  },
+  {
+   "id": "k7e200004",
+   "label": "Left value",
+   "component": "text-7",
+   "key": "text"
+  },
+  {
+   "id": "k7e200005",
+   "label": "Left label",
+   "component": "text-8",
+   "key": "text"
+  },
+  {
+   "id": "k7e200006",
+   "label": "Right value",
+   "component": "text-9",
+   "key": "text"
+  },
+  {
+   "id": "k7e200007",
+   "label": "Right label",
+   "component": "text-10",
+   "key": "text"
+  }
+ ],
+ "components": [
+  {
+   "id": "shape-1",
+   "name": "Card",
+   "type": "shape",
+   "x": 0,
+   "y": 0,
+   "w": 298,
+   "h": 530,
+   "config": {
+    "shape": "rounded",
+    "radius": 26,
+    "fillMode": "linear",
+    "angle": 180,
+    "fill": "#21242d",
+    "fill2": "#1c1f27",
+    "borderWidth": 1,
+    "borderColor": "#2b2e39",
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 18,
+      "blur": 40,
+      "color": "#000000",
+      "opacity": 45
+     }
+    ],
+    "innerShadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 0,
+      "color": "#ffffff",
+      "opacity": 5
+     }
+    ]
+   },
+   "data": {}
+  },
+  {
+   "id": "text-1",
+   "name": "Title",
+   "type": "text",
+   "x": 9,
+   "y": 28,
+   "w": 190,
+   "h": 34,
+   "config": {
+    "font": "poppins",
+    "fontSize": 16,
+    "fontWeight": 700,
+    "color": "#eceef2",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "Temperature"
+   },
+   "data": {},
+   "pin": {
+    "h": "left",
+    "v": "top"
+   }
+  },
+  {
+   "id": "segmented-1",
+   "name": "ModeSwitch",
+   "type": "segmented",
+   "x": 201,
+   "y": 20,
+   "w": 80,
+   "h": 46,
+   "config": {
+    "label": "Mode",
+    "textSize": 13,
+    "iconSize": 20,
+    "gap": 4,
+    "padX": 0,
+    "optionRadius": 200,
+    "well": true,
+    "wellBg": "#262a35",
+    "activeBg": "#36b6f4",
+    "activeFg": "#ffffff",
+    "optionBg": "#262a35",
+    "optionFg": "#5a5f6d",
+    "activeGlow": 20,
+    "options": [
+     {
+      "id": "m-heat",
+      "label": "Heat",
+      "value": "heat",
+      "icon": "mdi:fire",
+      "showLabel": false
+     },
+     {
+      "id": "m-cool",
+      "label": "Cool",
+      "value": "cool",
+      "icon": "mdi:snowflake",
+      "showLabel": false
+     }
+    ]
+   },
+   "data": {
+    "selected": "m-cool"
+   },
+   "binding": {
+    "source": "ha",
+    "property": "p7e100002"
+   },
+   "pin": {
+    "h": "right",
+    "v": "top"
+   }
+  },
+  {
+   "id": "line-1",
+   "name": "Divider",
+   "type": "line",
+   "x": 10,
+   "y": 85,
+   "w": 270,
+   "h": 2,
+   "config": {
+    "orient": "h",
+    "thickness": 1.5,
+    "color": "#2b2e39"
+   },
+   "data": {},
+   "pin": {
+    "h": "stretch",
+    "v": "top"
+   }
+  },
+  {
+   "id": "shape-2",
+   "name": "FromPill",
+   "type": "shape",
+   "x": 10,
+   "y": 110,
+   "w": 110,
+   "h": 40,
+   "config": {
+    "shape": "pill",
+    "fill": "#191b22",
+    "borderWidth": 0,
+    "innerShadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 2,
+      "color": "#000000",
+      "opacity": 35
+     }
+    ],
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 0,
+      "color": "#ffffff",
+      "opacity": 3
+     }
+    ]
+   },
+   "data": {},
+   "pin": {
+    "h": "left",
+    "v": "top"
+   }
+  },
+  {
+   "id": "icon-1",
+   "name": "FromClock",
+   "type": "icon",
+   "x": 24,
+   "y": 120,
+   "w": 20,
+   "h": 20,
+   "config": {
+    "icon": "mdi:clock-time-three",
+    "iconSize": 18,
+    "color": "#ffffff"
+   },
+   "data": {},
+   "pin": {
+    "h": "left",
+    "v": "top"
+   }
+  },
+  {
+   "id": "text-2",
+   "name": "FromTime",
+   "type": "text",
+   "x": 46,
+   "y": 112,
+   "w": 70,
+   "h": 36,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12.5,
+    "fontWeight": 700,
+    "color": "#ffffff",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "10:30 PM",
+    "letterSpacing": 0.1
+   },
+   "data": {},
+   "pin": {
+    "h": "left",
+    "v": "top"
+   }
+  },
+  {
+   "id": "text-3",
+   "name": "To",
+   "type": "text",
+   "x": 128,
+   "y": 112,
+   "w": 30,
+   "h": 36,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12.5,
+    "fontWeight": 700,
+    "color": "#d9dbe2",
+    "align": "center",
+    "valign": "middle",
+    "mode": "static",
+    "text": "to"
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "top"
+   }
+  },
+  {
+   "id": "shape-3",
+   "name": "UntilPill",
+   "type": "shape",
+   "x": 166,
+   "y": 110,
+   "w": 114,
+   "h": 40,
+   "config": {
+    "shape": "pill",
+    "fill": "#191b22",
+    "borderWidth": 0,
+    "innerShadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 2,
+      "color": "#000000",
+      "opacity": 35
+     }
+    ],
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 0,
+      "color": "#ffffff",
+      "opacity": 3
+     }
+    ]
+   },
+   "data": {},
+   "pin": {
+    "h": "right",
+    "v": "top"
+   }
+  },
+  {
+   "id": "icon-2",
+   "name": "UntilClock",
+   "type": "icon",
+   "x": 180,
+   "y": 120,
+   "w": 20,
+   "h": 20,
+   "config": {
+    "icon": "mdi:clock-time-three",
+    "iconSize": 18,
+    "color": "#ffffff"
+   },
+   "data": {},
+   "pin": {
+    "h": "right",
+    "v": "top"
+   }
+  },
+  {
+   "id": "text-4",
+   "name": "UntilTime",
+   "type": "text",
+   "x": 202,
+   "y": 112,
+   "w": 74,
+   "h": 36,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12.5,
+    "fontWeight": 700,
+    "color": "#ffffff",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "02:30 AM",
+    "letterSpacing": 0.1
+   },
+   "data": {},
+   "pin": {
+    "h": "right",
+    "v": "top"
+   }
+  },
+  {
+   "id": "dial-1",
+   "name": "Ticks",
+   "type": "dial",
+   "x": 22,
+   "y": 192,
+   "w": 242,
+   "h": 242,
+   "config": {
+    "preset": "custom",
+    "min": 0,
+    "max": 15,
+    "start": 290,
+    "sweep": 140,
+    "thickness": 2,
+    "trackShow": false,
+    "arcShow": false,
+    "marker": false,
+    "face": "none",
+    "inset": 0,
+    "ticks": "major",
+    "tickCount": 19,
+    "tickPos": "outside",
+    "tickOffset": 0,
+    "tickLen": 8,
+    "tickWidth": 2,
+    "tickColor": "#30333f",
+    "tickOpacity": 100,
+    "ends": "round"
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "center"
+   }
+  },
+  {
+   "id": "dial-2",
+   "name": "ScaleLabels",
+   "type": "dial",
+   "x": 22,
+   "y": 192,
+   "w": 242,
+   "h": 242,
+   "config": {
+    "preset": "custom",
+    "min": 10,
+    "max": 30,
+    "start": 270,
+    "sweep": 180,
+    "thickness": 2,
+    "trackShow": false,
+    "arcShow": false,
+    "marker": false,
+    "face": "none",
+    "inset": 9,
+    "ticks": "off",
+    "labels": [
+     {
+      "value": 10,
+      "text": "10°"
+     },
+     {
+      "value": 20,
+      "text": "20°"
+     },
+     {
+      "value": 30,
+      "text": "30°"
+     }
+    ],
+    "labelSize": 10.5,
+    "labelOffset": 15,
+    "labelColor": "#474b58"
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "center"
+   }
+  },
+  {
+   "id": "shape-4",
+   "name": "Bezel",
+   "type": "shape",
+   "x": 40,
+   "y": 210,
+   "w": 206,
+   "h": 206,
+   "config": {
+    "shape": "circle",
+    "fillMode": "radial",
+    "fill": "#1a1c23",
+    "fill2": "#121419",
+    "centerX": 50,
+    "centerY": 40,
+    "borderWidth": 1.5,
+    "borderColor": "#2c2f3a",
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 22,
+      "blur": 36,
+      "color": "#000000",
+      "opacity": 55
+     },
+     {
+      "x": 0,
+      "y": -2,
+      "blur": 6,
+      "color": "#ffffff",
+      "opacity": 3
+     }
+    ]
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "center"
+   }
+  },
+  {
+   "id": "shape-5",
+   "name": "Dome",
+   "type": "shape",
+   "x": 69,
+   "y": 239,
+   "w": 148,
+   "h": 148,
+   "config": {
+    "shape": "circle",
+    "fillMode": "radial",
+    "centerX": 42,
+    "centerY": 28,
+    "stops": [
+     {
+      "color": "#4b5063",
+      "at": 0
+     },
+     {
+      "color": "#353847",
+      "at": 38
+     },
+     {
+      "color": "#262833",
+      "at": 78
+     },
+     {
+      "color": "#1e2029",
+      "at": 100
+     }
+    ],
+    "borderWidth": 0,
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 14,
+      "blur": 26,
+      "color": "#000000",
+      "opacity": 60
+     },
+     {
+      "x": 0,
+      "y": 3,
+      "blur": 6,
+      "color": "#000000",
+      "opacity": 40
+     }
+    ],
+    "innerShadows": [
+     {
+      "x": 0,
+      "y": 1.5,
+      "blur": 1,
+      "color": "#ffffff",
+      "opacity": 9
+     },
+     {
+      "x": 0,
+      "y": -6,
+      "blur": 14,
+      "color": "#000000",
+      "opacity": 30
+     }
+    ]
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "center"
+   }
+  },
+  {
+   "id": "dial-3",
+   "name": "Ring",
+   "type": "dial",
+   "x": 50,
+   "y": 220,
+   "w": 186,
+   "h": 186,
+   "config": {
+    "preset": "custom",
+    "min": 0,
+    "max": 40,
+    "start": 180,
+    "sweep": 360,
+    "inset": 0,
+    "ends": "round",
+    "trackShow": true,
+    "trackColor": "#0f1116",
+    "trackOpacity": 100,
+    "arcShow": false,
+    "marker": false,
+    "ticks": "off",
+    "face": "none",
+    "thickness": 10,
+    "segments": [
+     {
+      "from": 0,
+      "to": 12.8,
+      "color": "#3cf7ad",
+      "colorMid": "#1fd3ea",
+      "color2": "#2e8dff",
+      "thickness": 6.5,
+      "glow": 45
+     },
+     {
+      "from": 20,
+      "to": 28.2,
+      "follow": "from",
+      "color": "#ff5268",
+      "color2": "#ff3aa8",
+      "thickness": 6.5,
+      "glow": 45
+     }
+    ],
+    "markers": [
+     {
+      "at": "value",
+      "size": 19,
+      "color": "#262931",
+      "outline": "#14161b",
+      "outlineWidth": 3.5,
+      "icon": "mdi:circle-medium",
+      "iconColor": "#525768",
+      "iconScale": 50
+     },
+     {
+      "at": "fixed",
+      "value": 0,
+      "size": 23,
+      "color": "#262931",
+      "outline": "#14161b",
+      "outlineWidth": 3.5,
+      "icon": "mdi:fan",
+      "iconColor": "#5d6272",
+      "iconScale": 58
+     }
+    ]
+   },
+   "data": {
+    "value": 20
+   },
+   "binding": {
+    "source": "ha",
+    "property": "p7e100001"
+   },
+   "pin": {
+    "h": "center",
+    "v": "center"
+   }
+  },
+  {
+   "id": "text-5",
+   "name": "Target",
+   "type": "text",
+   "x": 63,
+   "y": 279,
+   "w": 160,
+   "h": 58,
+   "config": {
+    "font": "poppins",
+    "fontSize": 51,
+    "fontWeight": 600,
+    "color": "#f6f7f9",
+    "align": "center",
+    "valign": "middle",
+    "mode": "value",
+    "decimals": 0,
+    "suffix": "°",
+    "letterSpacing": -0.5
+   },
+   "data": {
+    "value": 20
+   },
+   "binding": {
+    "source": "ha",
+    "property": "p7e100001",
+    "unit": "hide"
+   },
+   "pin": {
+    "h": "center",
+    "v": "center"
+   },
+   "style": {
+    "shadows": [
+     {
+      "x": 0,
+      "y": 0,
+      "blur": 10,
+      "color": "#ffffff",
+      "opacity": 14
+     }
+    ]
+   }
+  },
+  {
+   "id": "text-6",
+   "name": "TargetLabel",
+   "type": "text",
+   "x": 83,
+   "y": 337,
+   "w": 120,
+   "h": 20,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12.5,
+    "fontWeight": 500,
+    "color": "#a3a6b1",
+    "align": "center",
+    "valign": "middle",
+    "mode": "static",
+    "text": "Temperature"
+   },
+   "data": {},
+   "when": [
+    {
+     "property": "p7e100003",
+     "test": "is",
+     "value": "heating",
+     "set": {
+      "text": "Heating"
+     }
+    },
+    {
+     "property": "p7e100003",
+     "test": "is",
+     "value": "cooling",
+     "set": {
+      "text": "Cooling"
+     }
+    }
+   ],
+   "pin": {
+    "h": "center",
+    "v": "center"
+   },
+   "showWhen": {
+    "property": "p7e100001"
+   }
+  },
+  {
+   "id": "shape-6",
+   "name": "InfoPanel",
+   "type": "shape",
+   "x": 10,
+   "y": 446,
+   "w": 270,
+   "h": 70,
+   "config": {
+    "shape": "rounded",
+    "radius": 20,
+    "fill": "#191b22",
+    "borderWidth": 0,
+    "innerShadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 2,
+      "color": "#000000",
+      "opacity": 30
+     }
+    ],
+    "shadow": "list",
+    "shadows": [
+     {
+      "x": 0,
+      "y": 1,
+      "blur": 0,
+      "color": "#ffffff",
+      "opacity": 3
+     }
+    ]
+   },
+   "data": {},
+   "pin": {
+    "h": "stretch",
+    "v": "bottom"
+   }
+  },
+  {
+   "id": "line-2",
+   "name": "InfoDivider",
+   "type": "line",
+   "x": 142,
+   "y": 460,
+   "w": 4,
+   "h": 44,
+   "config": {
+    "orient": "v",
+    "thickness": 1.5,
+    "color": "#2a2d38"
+   },
+   "data": {},
+   "pin": {
+    "h": "center",
+    "v": "bottom"
+   }
+  },
+  {
+   "id": "text-7",
+   "name": "LeftValue",
+   "type": "text",
+   "x": 45,
+   "y": 456,
+   "w": 110,
+   "h": 30,
+   "config": {
+    "font": "poppins",
+    "fontSize": 24.5,
+    "fontWeight": 600,
+    "color": "#f3f4f7",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "69m²",
+    "letterSpacing": -0.3
+   },
+   "data": {},
+   "pin": {
+    "h": "scale",
+    "v": "bottom"
+   }
+  },
+  {
+   "id": "text-8",
+   "name": "LeftLabel",
+   "type": "text",
+   "x": 45,
+   "y": 486,
+   "w": 110,
+   "h": 18,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12,
+    "fontWeight": 600,
+    "color": "#5a5f6d",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "First flor"
+   },
+   "data": {},
+   "pin": {
+    "h": "scale",
+    "v": "bottom"
+   }
+  },
+  {
+   "id": "text-9",
+   "name": "RightValue",
+   "type": "text",
+   "x": 187,
+   "y": 456,
+   "w": 110,
+   "h": 30,
+   "config": {
+    "font": "poppins",
+    "fontSize": 24.5,
+    "fontWeight": 600,
+    "color": "#f3f4f7",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "46m",
+    "letterSpacing": -0.3
+   },
+   "data": {},
+   "pin": {
+    "h": "scale",
+    "v": "bottom"
+   }
+  },
+  {
+   "id": "text-10",
+   "name": "RightLabel",
+   "type": "text",
+   "x": 187,
+   "y": 486,
+   "w": 110,
+   "h": 18,
+   "config": {
+    "font": "poppins",
+    "fontSize": 12,
+    "fontWeight": 600,
+    "color": "#5a5f6d",
+    "align": "left",
+    "valign": "middle",
+    "mode": "static",
+    "text": "Time"
+   },
+   "data": {},
+   "pin": {
+    "h": "scale",
+    "v": "bottom"
+   }
+  }
+ ]
+}
