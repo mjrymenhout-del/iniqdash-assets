@@ -1,0 +1,46 @@
+{
+ "format": "iniqdash-popups",
+ "version": 1,
+ "items": [
+  {
+   "id": "bedroom",
+   "name": "Bedroom",
+   "description": "A calm room popup: the lights, the blinds and the temperature on one page.",
+   "file": "bedroom.iniqdash-popup.json",
+   "layout": "single",
+   "pages": 1,
+   "cards": 3,
+   "image": "assets/img/library/rooms/parents-bedroom.webp"
+  },
+  {
+   "id": "kitchen",
+   "name": "Kitchen",
+   "description": "The kitchen lights and the appliances that are running, in two tabs.",
+   "file": "kitchen.iniqdash-popup.json",
+   "layout": "tabs",
+   "pages": 2,
+   "cards": 4,
+   "image": "assets/img/library/rooms/kitchen.webp"
+  },
+  {
+   "id": "living-room",
+   "name": "Living room",
+   "description": "A room with a picture header and three tabs: what is on now, the lights, the climate and the TV.",
+   "file": "living-room.iniqdash-popup.json",
+   "layout": "tabs",
+   "pages": 4,
+   "cards": 5,
+   "image": "assets/img/library/rooms/living-room.webp"
+  },
+  {
+   "id": "security",
+   "name": "Security",
+   "description": "The alarm, the front door lock and the camera, with swipe pages.",
+   "file": "security.iniqdash-popup.json",
+   "layout": "pages",
+   "pages": 3,
+   "cards": 3,
+   "image": "assets/img/library/rooms/entrance.webp"
+  }
+ ]
+}
