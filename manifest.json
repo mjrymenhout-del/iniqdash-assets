@@ -1,0 +1,2690 @@
+{
+ "format": "iniqdash-assets",
+ "version": 1,
+ "files": {
+  "animations/showcase/air-conditioner.svg": {
+   "sha256": "eb7abc6d486c6d3859ef5da4ab9558c8a693212785a8d5c55a57202c858a9592",
+   "size": 7490
+  },
+  "animations/showcase/air-fryer.svg": {
+   "sha256": "a016708a301ba1097ed65fd5ceaf986cf636d1fdde1b6fd2dc53dff5a4dc66dd",
+   "size": 7893
+  },
+  "animations/showcase/air-purifier.svg": {
+   "sha256": "3e6cc36bcd5fb6cdc9f9dcda28b6f65442058742e967418daf6c3e651cfc690a",
+   "size": 9332
+  },
+  "animations/showcase/airflow.svg": {
+   "sha256": "8efffbdcc681bc047d1e0e1f7a31f0d7fa1d22c6c2b18a4a1f76768753060308",
+   "size": 8536
+  },
+  "animations/showcase/aquarium.svg": {
+   "sha256": "ab220e337079e57d058ca20cb7cdc76713d07523512555362b51a8708ed3e0e3",
+   "size": 8517
+  },
+  "animations/showcase/automatic-litter-box.svg": {
+   "sha256": "7f9b7c0fcb04033f60c0ae65e526fcf167c47c7a32c96a206e3c2bfdfbc80ffa",
+   "size": 7268
+  },
+  "animations/showcase/automatic-pet-feeder.svg": {
+   "sha256": "b12903d83c05cee9465db5b9cccf01ca5249e4f4b054166568c7a77158ef108c",
+   "size": 7505
+  },
+  "animations/showcase/blender.svg": {
+   "sha256": "b675f3cdf7c5af48b92c882a6d58be571489f52311803b156b22339af5c9bfeb",
+   "size": 7500
+  },
+  "animations/showcase/blue-gas-flame.svg": {
+   "sha256": "41257f92407214a2c90ece1902874b7f96889e10489d3ed3f1e918c6e223e159",
+   "size": 8409
+  },
+  "animations/showcase/ceiling-fan.svg": {
+   "sha256": "8af9ed866c264f16f5da35ea2cfd145239b78dfd07905587c805a2d78ca355a4",
+   "size": 7717
+  },
+  "animations/showcase/coffee-machine.svg": {
+   "sha256": "e8d91321923524d9299388d8d11dbe3e00a03f5a3add85fe7254e4baa50ccdbc",
+   "size": 8223
+  },
+  "animations/showcase/dishwasher.svg": {
+   "sha256": "52549e6c86bc503d60c4d98de7fa317f7923e0de269cf74b7b6bf99e79453c4c",
+   "size": 12413
+  },
+  "animations/showcase/electrical-energy.svg": {
+   "sha256": "b6a2897ab97aadb1b6430d137c7f4b1b3774d8024c836a0ed5ec3270798d2c23",
+   "size": 7390
+  },
+  "animations/showcase/ev-charger.svg": {
+   "sha256": "6ae8f3544c726185734df00a2d26e51d6805e5267632b9f13c96d720cd983edc",
+   "size": 7325
+  },
+  "animations/showcase/extractor-hood.svg": {
+   "sha256": "2df6261f70193b006096be9bf66f8387d26f70ff0a7ff33722404cf375e46347",
+   "size": 9337
+  },
+  "animations/showcase/flowing-water.svg": {
+   "sha256": "7eb5e570c3db1204c8e3ab8ed9208b8930ef2a659a629ce4696a045498b5e745",
+   "size": 8085
+  },
+  "animations/showcase/garden-fountain.svg": {
+   "sha256": "faf3549a24be18648a4bd8c5faf1bf629c74aec5327f8073f7adf11a0bac5497",
+   "size": 8891
+  },
+  "animations/showcase/garden-sprinkler.svg": {
+   "sha256": "3fcb0ca64a55d0cc91e49fe0f643efe7292b6bab39b6a87306435e9a823229db",
+   "size": 9305
+  },
+  "animations/showcase/gas-hob.svg": {
+   "sha256": "6d39dd9619475701890a5af9db1d2dd91ad842febe30759b254db49a43110b9e",
+   "size": 1402075
+  },
+  "animations/showcase/heat-pump.svg": {
+   "sha256": "f142000265d3b17d00f84db5377bceb0e0a566c0b798bbee8a81fd63d9afd07d",
+   "size": 9143
+  },
+  "animations/showcase/heat-shimmer.svg": {
+   "sha256": "c6d6296002ac7f3ffbddbf8a776d658e91a40eada5a9eadfbcf7c66d7217a708",
+   "size": 7840
+  },
+  "animations/showcase/home-battery.svg": {
+   "sha256": "6d5cfe5e20f5c239425e5eae97caa770e5a27c71f1d9cf2bdab87dfe00ab9b6c",
+   "size": 7311
+  },
+  "animations/showcase/hot-water-boiler.svg": {
+   "sha256": "306e1a78a83268011763b6fa5014ef82cb42091f1a2c73dbaae241b8c734ff30",
+   "size": 7075
+  },
+  "animations/showcase/humidifier.svg": {
+   "sha256": "0c41cc9b749c272ebdbc6f5f9bbdc8c373c8c564b7248dba3fcd44edcc100c3d",
+   "size": 7618
+  },
+  "animations/showcase/kettle.svg": {
+   "sha256": "71e11771a48474c408b205727cb14cd67b66aa09d733c0408984650ddb7ad4e1",
+   "size": 8971
+  },
+  "animations/showcase/microwave.svg": {
+   "sha256": "55c2064309a9b81791563b4253e8d64486ae3903cc843dff32ccfd34a67f2194",
+   "size": 7659
+  },
+  "animations/showcase/motion-sensor.svg": {
+   "sha256": "c167c452040e631837c63e4db9bba93e1ac15ba1b05e78c46a0da45c31f00b17",
+   "size": 6847
+  },
+  "animations/showcase/oven.svg": {
+   "sha256": "8562d4bd496b185bf62e3257d6cf2422fa999f8d13f35b8c0f5bc6eea72e873b",
+   "size": 8291
+  },
+  "animations/showcase/pellet-stove-flame-simple.svg": {
+   "sha256": "ce0bf2022ef326f023136700fcf1f97bc12f5f35a8812ef91196b76460c6eddc",
+   "size": 8427
+  },
+  "animations/showcase/pellet-stove-flames.svg": {
+   "sha256": "113a0c1601b4ec54f46ef141c970dd203faa6181616d33bb103f243f1a3af3bc",
+   "size": 1018870
+  },
+  "animations/showcase/pet-water-fountain.svg": {
+   "sha256": "6cb2e4f8b6f5c14289acf60d3c6754bff346e8471801fd099c02e87b8f2ab045",
+   "size": 7243
+  },
+  "animations/showcase/pool-pump.svg": {
+   "sha256": "33d5f43d8a8d4bbe435193e90b750e98e211911630b743bb20746acf24ee7024",
+   "size": 8099
+  },
+  "animations/showcase/pulsing-glow.svg": {
+   "sha256": "1f529b6f48b871e5da526bb5b500c716ee2182a52d4ffe5653cc88519f0d5398",
+   "size": 6609
+  },
+  "animations/showcase/radiator.svg": {
+   "sha256": "80930e9acd2cfbb19d83ebbd9ebbab610fff9176796ce439a85aeb6f5c8ceb9f",
+   "size": 8055
+  },
+  "animations/showcase/rgb-led-strip.svg": {
+   "sha256": "61b9e6bf26789fe1d821c1480e3c507dd59982ec69e215a51b3fd50bc495122d",
+   "size": 459955
+  },
+  "animations/showcase/rice-cooker.svg": {
+   "sha256": "1b4f5f420ee4ccfe986774077eb48d45b686e82a2d8ef7ceb8cb98acd8e8ae27",
+   "size": 7624
+  },
+  "animations/showcase/robot-lawn-mower.svg": {
+   "sha256": "49f5ef507f70e9d0d48faf3e4c3b4cf2325a5ccb96b7ca5905a19a34e4caf4d5",
+   "size": 9141
+  },
+  "animations/showcase/robot-mop.svg": {
+   "sha256": "994e8e4172642f31370916052c61b31090109f1a7077a3e8454d9730fe565faa",
+   "size": 9784
+  },
+  "animations/showcase/robot-vacuum.svg": {
+   "sha256": "76d211d18d333545ea7ccb7a9f988f7285bf243c8bd8a0345b3d7a3ef17a7cce",
+   "size": 10102
+  },
+  "animations/showcase/rotation.svg": {
+   "sha256": "e7a3c3c001e001dcf4e3909bc2e2c94e5d5dedb18956e77d5aab08bb9ee7b807",
+   "size": 8172
+  },
+  "animations/showcase/smart-bulb.svg": {
+   "sha256": "d80a02f5bc34ea582a883ccc67ca2b287a327b27965cb635815a5f9d903ec077",
+   "size": 7256
+  },
+  "animations/showcase/smart-doorbell.svg": {
+   "sha256": "19b272c35401b2e1beadcbf8ec336c440faf882b8cba3c92968a65924b846032",
+   "size": 6670
+  },
+  "animations/showcase/smart-pet-door.svg": {
+   "sha256": "6e195d3539cc70f43b6b65d028dd676311c08f5b6047bdae8180ad3457e99b63",
+   "size": 821563
+  },
+  "animations/showcase/smoke.svg": {
+   "sha256": "f53cf2b68d403fb0c5ea0277fb4d2d041531171d11e251de5e83ce66b2485b5b",
+   "size": 9091
+  },
+  "animations/showcase/soap-bubbles.svg": {
+   "sha256": "a50ffe240c830d6f1a0e21379bba316ea4d3663bda488d5498dcbcc54903e4cd",
+   "size": 8367
+  },
+  "animations/showcase/solar-panels.svg": {
+   "sha256": "d5045bb7217308479dddc9713b53ca2ebde23540f7be3d928e23ae8c93ea0de4",
+   "size": 8056
+  },
+  "animations/showcase/stand-mixer.svg": {
+   "sha256": "7c2ae0bb0833e45c1d19f0ccce64d1bcbba93656db16a0beced976067c919425",
+   "size": 7241
+  },
+  "animations/showcase/steam.svg": {
+   "sha256": "042a577b7737fd4be8dc764cf43793c8edce1c83bf700582e9ca40d8040e7df4",
+   "size": 8367
+  },
+  "animations/showcase/toaster.svg": {
+   "sha256": "52dc9e7d0fb3e535f7e6b0707e0ceb1095ec1c7e6bf86bca9f3e6775e624d5a8",
+   "size": 8053
+  },
+  "animations/showcase/tumble-dryer.svg": {
+   "sha256": "2aaeaa094db864cc01019f149268369c918a6fc4b135b848b2db3f43ac4ea888",
+   "size": 8162
+  },
+  "animations/showcase/ventilation-extractor.svg": {
+   "sha256": "7bf6048bbcc1ab3af17c3d382c024f56ba0ea1e71958e1701ccf146c4cff7922",
+   "size": 9351
+  },
+  "animations/showcase/washing-machine.svg": {
+   "sha256": "794937d37052fa73d4d7863273c2790c87a70cd7bd66140222cedfdfe4431893",
+   "size": 15483
+  },
+  "animations/showcase/water-tank.svg": {
+   "sha256": "0eb20f7ad9edb7f200b36fd6c810a9a343b91e4676ae54ccccc6a23fde5936ed",
+   "size": 7757
+  },
+  "animations/showcase/water-tap.svg": {
+   "sha256": "0c513bd887a839d172730056dd29788d00c76e01a952235155917616bc66c502",
+   "size": 7873
+  },
+  "animations/showcase/wifi-router.svg": {
+   "sha256": "b4abc571331126cf757c30317b132e32ea3faa508bf9300b7c50c729119ae99a",
+   "size": 367498
+  },
+  "animations/showcase/window-cleaning-robot.svg": {
+   "sha256": "22e76900608adcc2b081511a9281e7ce9190e91a5179554dcfb0f9b452e44852",
+   "size": 9118
+  },
+  "animations/simple/airflow.svg": {
+   "sha256": "43e2c219fc7185ba5689d0ad3da9926aa4f76de225e9677af4b7f040c21eae35",
+   "size": 3202
+  },
+  "animations/simple/amber-pulse.svg": {
+   "sha256": "b697532df0b02e8224e325a69a076591395499d5eda92d64fcee78999c5f5eda",
+   "size": 3202
+  },
+  "animations/simple/amber-swirl.svg": {
+   "sha256": "e9c4889a6002c973988e898ae82902e4cd42cb19f453ec496626ed959fb3c68e",
+   "size": 3126
+  },
+  "animations/simple/coffee-brewing.svg": {
+   "sha256": "b42b0a3a463bc1fec750a41a547fbb1da8bb0bd2f3ccb4adefaac4f3acf17bd9",
+   "size": 3741
+  },
+  "animations/simple/ev-charger-charging.svg": {
+   "sha256": "53fe9f9be95289967bee3b8d70af1946e6603bd10757d77b184cda7145f0ddf9",
+   "size": 3332
+  },
+  "animations/simple/fan.svg": {
+   "sha256": "4fa27b800b7d83f1b48501b7a7328c87e6489a7422d71472de5238cad023a0c0",
+   "size": 3979
+  },
+  "animations/simple/heat-waves.svg": {
+   "sha256": "42adfb57970e4507ea01da07a4b3623fad3cb100baffad4345e730cf20efe33c",
+   "size": 3191
+  },
+  "animations/simple/motion-sensor-detected.svg": {
+   "sha256": "5c56872070e5ea20bb8837ba6ca574f021e565c762400c057df7799a394aeb4b",
+   "size": 3195
+  },
+  "animations/simple/pellet-stove-flame.svg": {
+   "sha256": "9a034345fb40c069ee91f0175a1457cb9b52211d4719ac0484887dc8dba6ef1a",
+   "size": 3111
+  },
+  "animations/simple/pet-feeder-dispensing.svg": {
+   "sha256": "1dc93ab121536699ad7e6df6c92008a09dd690899bda4b229e5f1947e4d36866",
+   "size": 3555
+  },
+  "animations/simple/printer-printing.svg": {
+   "sha256": "123b7a669818885ef278240853234bb508a702813ab48450e90401bbf0cb75c4",
+   "size": 3344
+  },
+  "animations/simple/rgb-leds-color-chase.svg": {
+   "sha256": "bf7ad7d7e4decbb9379fe0a20a3e9575c9f05a2872191c22acc748820df54e17",
+   "size": 3505
+  },
+  "animations/simple/robot-mop-cleaning-discs.svg": {
+   "sha256": "e5ad2f9898d0b9355ab1988c42670cacafb27b468175e4927176da2f7b1e4f4e",
+   "size": 4505
+  },
+  "animations/simple/robot-mower-blades.svg": {
+   "sha256": "c4e617feee1ea542a114fa7562a7536adb758edb1c4934810128644428a635cb",
+   "size": 3582
+  },
+  "animations/simple/robot-vacuum-side-brush.svg": {
+   "sha256": "5c27f2ef7714ff72209900976b97cd633d2d37ae0bca5ec65ee14ef1f70d6168",
+   "size": 4862
+  },
+  "animations/simple/sensor-alert.svg": {
+   "sha256": "d0f13fc53e38826ee8a2fe1bdffb1c28b56b8769303723a811998f47a4a252dd",
+   "size": 3164
+  },
+  "animations/simple/snowflake.svg": {
+   "sha256": "f63650149871e00f916217f51e7a58c0c85f3d85b4b810d8b5ded606f1df5afb",
+   "size": 3252
+  },
+  "animations/simple/solar-panels-producing.svg": {
+   "sha256": "21d14c584ebaeed6b9509f4453fbe1a90f4d75123c22077bdd6ef5985ec3bd79",
+   "size": 3934
+  },
+  "animations/simple/washing-machine-vibrating.svg": {
+   "sha256": "3d04bcb5fb823a2545f638b876fee4b75c390473532bd5ce09ff5b630c5ebacd",
+   "size": 3219
+  },
+  "animations/simple/washing-machine-wash.svg": {
+   "sha256": "02e421654d138ad1ab3ff9b03bce3cdec7839a62f51575ff7508200761d78086",
+   "size": 3828
+  },
+  "animations/simple/water-drops.svg": {
+   "sha256": "5ae13931917c0c883321765cb367623e0a4b47a5cdb2b65a50454ea1fd53b9c2",
+   "size": 3904
+  },
+  "animations/simple/water-spray.svg": {
+   "sha256": "9ebb5eb7db34989fb87971de7cdbe88a12b1b51d83a1386fd81d1dc791dae793",
+   "size": 4929
+  },
+  "animations/simple/water-swirl.svg": {
+   "sha256": "e92f62453fec2da2c6fb5ab202341cc74bb4a0930cc1ee9614e72d4e63966bb4",
+   "size": 3133
+  },
+  "fonts/Manrope-OFL.txt": {
+   "sha256": "d826ab6583b12c26807d8716a545bdbbb672df04f48608a364ba9efdbe501c30",
+   "size": 4383
+  },
+  "fonts/inter/OFL.txt": {
+   "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+   "size": 4477
+  },
+  "fonts/inter/inter-latin-ext-wght-normal.woff2": {
+   "sha256": "34b9c504cab7a73e37b746343a449132e56cf7b5481af2cb81dc74dcff25c956",
+   "size": 85068
+  },
+  "fonts/manrope-latin-ext-wght-normal.woff2": {
+   "sha256": "3911b66d9f2e005a4b989223405d0e5032619c668597ba467cc76a23c8fffcfb",
+   "size": 15120
+  },
+  "img/cameras/garden.jpg": {
+   "sha256": "3852086be61753dc463c855019542abf6d170441343fb0aca67ee292e17d8927",
+   "size": 17231
+  },
+  "img/cameras/living.jpg": {
+   "sha256": "621887f5c3c95748f650e71fe683357a6a8f79a64895916591eb5dd3055f4dc5",
+   "size": 21398
+  },
+  "img/library/appliances/beverage-cooler.webp": {
+   "sha256": "93bd1e9d1b6b13dc9a7bd8d707575400d111fcb641da169c660d17940c00283b",
+   "size": 21408
+  },
+  "img/library/appliances/dishwasher.webp": {
+   "sha256": "d6ad994c0ad2b24da0b476ffe7d4b6dd342395728564eceaa9de409a1c9a493e",
+   "size": 11768
+  },
+  "img/library/appliances/mini-fridge.webp": {
+   "sha256": "02493ec8927adfa0eb28618ae7190360f52cffa35219c7a751a4d2e2924f1174",
+   "size": 15076
+  },
+  "img/library/appliances/oven.webp": {
+   "sha256": "92c4a297bdde9d8a160e24e12859364f33422f66135eab92d36d74509cfcafa6",
+   "size": 19918
+  },
+  "img/library/appliances/pellet-stove.webp": {
+   "sha256": "d6bf3b99a1bc76cf73c69a6bc3949d7138738d05a468969e2bafa6b0ab520dcc",
+   "size": 14444
+  },
+  "img/library/appliances/refrigerator.webp": {
+   "sha256": "bfc63d3124d8c412158399c866562be1794118b959871ebdeae9497a84188233",
+   "size": 14014
+  },
+  "img/library/appliances/thumbs/beverage-cooler.webp": {
+   "sha256": "dc8e84709033692f73c8ce0e120fda3de8f1c18215dc4fd6ef5f2da33567cbcf",
+   "size": 14156
+  },
+  "img/library/appliances/thumbs/dishwasher.webp": {
+   "sha256": "ff509bae3a5d1ba3bafbe9a23aa57f1bed93207a0fd645d90b361cb10b1bf228",
+   "size": 8268
+  },
+  "img/library/appliances/thumbs/mini-fridge.webp": {
+   "sha256": "d0642b6367c859c4a7171827fc50aef9ed6f31e7b44a6bdce4f829bb84f0d501",
+   "size": 10244
+  },
+  "img/library/appliances/thumbs/oven.webp": {
+   "sha256": "bd0544b2828d5cd9fa937649395d67756d0b131004159d6f78c76b4a42233900",
+   "size": 13248
+  },
+  "img/library/appliances/thumbs/pellet-stove.webp": {
+   "sha256": "e9aa7f9fec7eed9562b4a7dde78bdfd8856845ced6a631af9cffaa4c49bc80cd",
+   "size": 9642
+  },
+  "img/library/appliances/thumbs/refrigerator.webp": {
+   "sha256": "d9979f6e3b982fb178301d7d4119b345f907ef3d74e68c6696d618c660d388e5",
+   "size": 9700
+  },
+  "img/library/appliances/thumbs/tumble-dryer.webp": {
+   "sha256": "bf7bae7a42a7cc932022c971c1b3ed906163065689cbee954ca20cde6e5a0623",
+   "size": 12896
+  },
+  "img/library/appliances/thumbs/washing-machine.webp": {
+   "sha256": "e7fb955fd7b746667803cc95ad5753812c57d149ba78197d5b6f5b06c783080b",
+   "size": 12786
+  },
+  "img/library/appliances/thumbs/wine-cooler.webp": {
+   "sha256": "42846d3470697104c630247cc4b816996dab34f6e8d3f9dc457cef1a40b1c994",
+   "size": 14826
+  },
+  "img/library/appliances/tumble-dryer.webp": {
+   "sha256": "c52873c20c23f84f56d0ad846234e9cb446b5a20aecba2b16de910ae7fbbefb6",
+   "size": 18686
+  },
+  "img/library/appliances/washing-machine.webp": {
+   "sha256": "e12be005bbb157fb897c4a3259f17626373a420747943076e5285c38f46bfade",
+   "size": 17480
+  },
+  "img/library/appliances/wine-cooler.webp": {
+   "sha256": "278787a2e4d4f47a322a8df79ee092318c9ef8ff778f2507bffb8822a8d4df97",
+   "size": 22932
+  },
+  "img/library/climate/ac-indoor.webp": {
+   "sha256": "ea5a442e4c63dc13e55c7d58c5f72cf0458b36b2b5495430c5e78442885d15d4",
+   "size": 18190
+  },
+  "img/library/climate/ac-outdoor.webp": {
+   "sha256": "5758ae428d653ef6c3ca5878309a88de88fe0011c4923bfa648b87bfd04b41ea",
+   "size": 28862
+  },
+  "img/library/climate/air-purifier.webp": {
+   "sha256": "e31b3c0bc1b592d0f9399768096b98e99f4e509b2062177f0c7f835f06993fce",
+   "size": 22544
+  },
+  "img/library/climate/buffer-tank.webp": {
+   "sha256": "c65874aa3e647f3c18a36c1b8fea4c8cd819f696253802fe383069f7d3481c65",
+   "size": 23398
+  },
+  "img/library/climate/extractor-fan.webp": {
+   "sha256": "02a6c8aa80369d6dac60fbd819873797128ce67ca5d84fe1232f300b3ae9c3c3",
+   "size": 28290
+  },
+  "img/library/climate/gas-boiler.webp": {
+   "sha256": "86d9862b96322bee7ca99fd5f45aa0721790763a31f537fe7dc4cdf8df70cfb1",
+   "size": 20114
+  },
+  "img/library/climate/heat-pump-water-heater.webp": {
+   "sha256": "6bf7039925bd5ca94739f950023e6bfdfcd5666baec3e36058ed7397cae70409",
+   "size": 22980
+  },
+  "img/library/climate/heat-pump.webp": {
+   "sha256": "e0ad2e0fdcb0fece1adcc977f7b398ce40c800165be58be71a706fb672c9a1a6",
+   "size": 31432
+  },
+  "img/library/climate/hot-water-tank.webp": {
+   "sha256": "414873b0154bb735a7e71ce331306b8c631db03777c999f09c66cae3d0670927",
+   "size": 20720
+  },
+  "img/library/climate/hrv.webp": {
+   "sha256": "371b0b78fb6e2b3b909092c134a8871fc053ac136bc7aa2867a7061a9b3cfb2a",
+   "size": 19802
+  },
+  "img/library/climate/radiator-valve.webp": {
+   "sha256": "45f97d11c87a2a60ec3c2562bfa14c7580b678937cd497a82e4e0965091a10a1",
+   "size": 34020
+  },
+  "img/library/climate/radiator.webp": {
+   "sha256": "14b5d8176e5daa0a636bbc298230735740cdb5583feb17a3a5fdc26bd349575b",
+   "size": 23436
+  },
+  "img/library/climate/thumbs/ac-indoor.webp": {
+   "sha256": "0b7e344d3c7e4ae4f9b348685379ec3fe3e7e3d55e7c976c42349799c5008139",
+   "size": 9962
+  },
+  "img/library/climate/thumbs/ac-outdoor.webp": {
+   "sha256": "cdcb5cbfb232c6639acbee008ed0f2db936fb66a84a80e086760aedc3a2943dc",
+   "size": 16204
+  },
+  "img/library/climate/thumbs/air-purifier.webp": {
+   "sha256": "95794626ad3962aa984d6ad8363a9368ed11fdb9efbbb8319b1e5d5b9c6653d0",
+   "size": 12886
+  },
+  "img/library/climate/thumbs/buffer-tank.webp": {
+   "sha256": "5d39a0efc60e76be0bc429e362b38cf2be58246e980aaf905e2fb8a67c34ef48",
+   "size": 13040
+  },
+  "img/library/climate/thumbs/extractor-fan.webp": {
+   "sha256": "ed119b457046444b0d857740cebb641b9502f4dc9ebefb5fdbc4ff69edf0fffb",
+   "size": 15760
+  },
+  "img/library/climate/thumbs/gas-boiler.webp": {
+   "sha256": "6b6f7f9c37ab614fef61f69682464c2bf7b9f30a900a8e892533538775577cad",
+   "size": 11382
+  },
+  "img/library/climate/thumbs/heat-pump-water-heater.webp": {
+   "sha256": "93d410775789f0a8ffe56590a7cf69c1fdfef0a09dcdc610b725baa78c4edfd2",
+   "size": 12718
+  },
+  "img/library/climate/thumbs/heat-pump.webp": {
+   "sha256": "7e2ec9a4dd7d7fee67a161f2311efdf3c3a40e0ceb993311b3849f6ac8d4fdb2",
+   "size": 17926
+  },
+  "img/library/climate/thumbs/hot-water-tank.webp": {
+   "sha256": "9b3e0c9f7d641ffacb0f08c0d3168a39fb8641f83ffa4f0baff1b8b698f15174",
+   "size": 11526
+  },
+  "img/library/climate/thumbs/hrv.webp": {
+   "sha256": "2994825ae8b82bacddfe0c3bf44db8dee6e712284bfe74cebac01b9057e44549",
+   "size": 11436
+  },
+  "img/library/climate/thumbs/radiator-valve.webp": {
+   "sha256": "e72ccd4c2f16656091eaeb683c1f4055e89775998a580781659d74449ef39179",
+   "size": 18886
+  },
+  "img/library/climate/thumbs/radiator.webp": {
+   "sha256": "ea65846fd595b9c10380cf308f9c6d2b9ab1e9e72267c00b30138282a8c1ea5d",
+   "size": 13112
+  },
+  "img/library/climate/thumbs/ufh-electric.webp": {
+   "sha256": "3cc28e1c95b4079c019473541c2179a54a87e1b37d48a51924b145e941d42e66",
+   "size": 15236
+  },
+  "img/library/climate/thumbs/ufh-manifold.webp": {
+   "sha256": "c8b79fcd6fd88d3b1eea32f3d44c018b4795c2e74f1dd146d29c880ad851f110",
+   "size": 21972
+  },
+  "img/library/climate/ufh-electric.webp": {
+   "sha256": "c061ec430dd93d23046ef93dd38c82a245fa200ed659b0819658964f798ef787",
+   "size": 28460
+  },
+  "img/library/climate/ufh-manifold.webp": {
+   "sha256": "4fb44f1b5cc0f8f75c45c81f572b4850f92b9c1a71a68716330d911595edd53d",
+   "size": 39392
+  },
+  "img/library/controls/blind-controller.webp": {
+   "sha256": "eef0c40979ec5a99cf946ad8b2c5735f49984a7edffce4dd06ce4d56b15f1127",
+   "size": 24008
+  },
+  "img/library/controls/curtain-motor.webp": {
+   "sha256": "d2232506d7a88d5466f2390a4e55b389cbc86760992089a5f480e14f9d796a9d",
+   "size": 39680
+  },
+  "img/library/controls/double-socket.webp": {
+   "sha256": "4a8ace8dd2c27cc698b94901181c54ef9f6dfc8f1485c686ac779765d93972e7",
+   "size": 15052
+  },
+  "img/library/controls/double-wall-switch.webp": {
+   "sha256": "e7f16035c3a8443eeccfa30c2d7e642db94357bcf36808006422a3249c4da594",
+   "size": 11224
+  },
+  "img/library/controls/garage-controller.webp": {
+   "sha256": "833ac636fb57419a8e12db3ca65883ba9f0477b799aaac8c02d556ad85a58d38",
+   "size": 21212
+  },
+  "img/library/controls/light-module.webp": {
+   "sha256": "768ff64a4ec49f0111cba092a716000fdd8d583a20c4b10d642fbfe4acb18aa6",
+   "size": 16972
+  },
+  "img/library/controls/outdoor-smart-plug.webp": {
+   "sha256": "fbd9420fd2b22c0254e1c6de4c75f193cc63064d2f1159b91818a30349427d8e",
+   "size": 18680
+  },
+  "img/library/controls/power-strip.webp": {
+   "sha256": "2ac4b4dee7f785af8b50c89ae1f3018d1f18dc939f1aca3ec3308d0096d043a5",
+   "size": 21406
+  },
+  "img/library/controls/radiator-valve.webp": {
+   "sha256": "e2041279151318c28ae6dad18e7b15901b69bc5c5ba0719aefdf8dc76bdda2ac",
+   "size": 27690
+  },
+  "img/library/controls/rotary-dimmer.webp": {
+   "sha256": "3b28e4b48ae7909f87d9ba8810bddc19b8d699c853709bc8cdea58e95dfa9ceb",
+   "size": 14460
+  },
+  "img/library/controls/scene-remote.webp": {
+   "sha256": "1901ff93693779ed775ad5b832a5df2cec02b5cf78368b516752e0a4da9b508a",
+   "size": 12866
+  },
+  "img/library/controls/smart-button.webp": {
+   "sha256": "6fa8bf9b7ac73d77aa76d8065d7d3158bef91dc797f717699f41c525fc77f45b",
+   "size": 13624
+  },
+  "img/library/controls/smart-plug.webp": {
+   "sha256": "fdac2c17d809ae5c2636285eecbf6c9451512b12f3abd1f7f7e0b5aa4b142f87",
+   "size": 20092
+  },
+  "img/library/controls/smart-relay.webp": {
+   "sha256": "1318b26441a97aa5dfdcf79dd24882e746da91bd98d746c0c18d6dac52376864",
+   "size": 17036
+  },
+  "img/library/controls/thermostat-round.webp": {
+   "sha256": "3669421e43a960bb02e905313d58345af6f4c71e38d8105eb9fd1900d355a88d",
+   "size": 35984
+  },
+  "img/library/controls/thermostat-wall.webp": {
+   "sha256": "58ef47bbbebf1f998bd07b8ab57ca8df6fdd97bfdbe4a7f0989179bba9382bc7",
+   "size": 25522
+  },
+  "img/library/controls/thumbs/blind-controller.webp": {
+   "sha256": "83f20aaa452779571ed52df1563aa5c6c3587e4f955a3f5ea85f5987e6b546f1",
+   "size": 15306
+  },
+  "img/library/controls/thumbs/curtain-motor.webp": {
+   "sha256": "4146fb01ef82ff02745e317f9687e317b5384b1b7f654eb82b836fac325b3d24",
+   "size": 22782
+  },
+  "img/library/controls/thumbs/double-socket.webp": {
+   "sha256": "7760ca3a4b3aeb8a7a5b3a176e08ad5d865a8802f0a0f3dae643893fe3187656",
+   "size": 7900
+  },
+  "img/library/controls/thumbs/double-wall-switch.webp": {
+   "sha256": "58cee6ce782212f8c20954c8f676da1eda4d1a9508f047b7840448c850a637ee",
+   "size": 6454
+  },
+  "img/library/controls/thumbs/garage-controller.webp": {
+   "sha256": "20adc4334e6afc55887c425c3192e8142567a4609ca2cdab9d6bc1f59f6ede0f",
+   "size": 14110
+  },
+  "img/library/controls/thumbs/light-module.webp": {
+   "sha256": "9b3f8fa2dca9de8c26966e200f0bf2122e25b43bc49915f0113bb93725c57d1b",
+   "size": 9156
+  },
+  "img/library/controls/thumbs/outdoor-smart-plug.webp": {
+   "sha256": "1871297ac88cf053deb9b766d05d41b3bae189968327e0636cfd7fd8b7eb9214",
+   "size": 10736
+  },
+  "img/library/controls/thumbs/power-strip.webp": {
+   "sha256": "d15064aa1fb7e7a563baeeaf35106546fec57e1ba5cdcc90b91071c39a58fe03",
+   "size": 11752
+  },
+  "img/library/controls/thumbs/radiator-valve.webp": {
+   "sha256": "3bba7109eecffb83637cbe58fa8d184c259d1679e39a61971ecf530c31f220c3",
+   "size": 17136
+  },
+  "img/library/controls/thumbs/rotary-dimmer.webp": {
+   "sha256": "c7042b10f460ae3aaffd687b02173a33d9ef1bebe654ae55eb28b11d33abf959",
+   "size": 8008
+  },
+  "img/library/controls/thumbs/scene-remote.webp": {
+   "sha256": "b2b64cee8e4f25cc5790db06400992f4bf979865c3cdbed1cdaf024d0f7bb482",
+   "size": 6994
+  },
+  "img/library/controls/thumbs/smart-button.webp": {
+   "sha256": "c3f5c25cdaf2aab68c4fc8a599967581ac0ea28784a2508754950c58fdc9ce13",
+   "size": 7004
+  },
+  "img/library/controls/thumbs/smart-plug.webp": {
+   "sha256": "3b7cee8442241128f36da03388943d1bda6907efcc4e34215b6cd9125c84bbdf",
+   "size": 10738
+  },
+  "img/library/controls/thumbs/smart-relay.webp": {
+   "sha256": "9e3849d164a557f743436cc43c8506661c31aadd713034e79d3833e787496ebb",
+   "size": 9348
+  },
+  "img/library/controls/thumbs/thermostat-round.webp": {
+   "sha256": "b286438042e5de4e2c74661346a1de6ebf18ba4446911b2c159b45e5f94c6c14",
+   "size": 23124
+  },
+  "img/library/controls/thumbs/thermostat-wall.webp": {
+   "sha256": "439acc6fb4db3d074cc96d5911b518b47e035c79342c0cc68a8eb54f43a80320",
+   "size": 17308
+  },
+  "img/library/controls/thumbs/triple-wall-switch.webp": {
+   "sha256": "90fd2c76bbb29497a45646b14ddc78ac69fd70ca7a0c5147962a13c7c6ab1d53",
+   "size": 7268
+  },
+  "img/library/controls/thumbs/wall-switch.webp": {
+   "sha256": "05ad27da81a1973b1ae5b7712cb31876675754a5e98e9d82a7e7096ae0e473d8",
+   "size": 6762
+  },
+  "img/library/controls/thumbs/weatherproof-relay.webp": {
+   "sha256": "c95dcb17662db3a3a118e2e03551bfc4eadfa227c50d8499087b2a2c4ad16c08",
+   "size": 14242
+  },
+  "img/library/controls/triple-wall-switch.webp": {
+   "sha256": "f822f23d6d002c1e8b218cc62139b162cd5d724ca5c34f920a677b57750c016b",
+   "size": 12670
+  },
+  "img/library/controls/wall-switch.webp": {
+   "sha256": "18414179009cfe4e4de85a26b38886dfb1f8d177453b815bf2546517eee59584",
+   "size": 11486
+  },
+  "img/library/controls/weatherproof-relay.webp": {
+   "sha256": "874c1b65594e050a774c001545e13f24c82f2561a660fd82fc4ba798c5166b2b",
+   "size": 24076
+  },
+  "img/library/energy/current-clamp.webp": {
+   "sha256": "a31b97d19446cd970de76bf513cdeefaf50ad0377948206ab7aa5f6ab38fe9b7",
+   "size": 26282
+  },
+  "img/library/energy/din-relay.webp": {
+   "sha256": "ff746dbea94e737ff98ca8970c55e78f2d8ae336c4d7ef25e40d6b9de41438fe",
+   "size": 19898
+  },
+  "img/library/energy/distribution-board.webp": {
+   "sha256": "cef9b7aefeaf21408c3f364a9cb9f01bb9703ab93b96eb6c8f3d3b605b3f247d",
+   "size": 22726
+  },
+  "img/library/energy/energy-display.webp": {
+   "sha256": "5320b2c1e5ef8c174f588740fe9b11ee087663a55112c007d270856a2829ea47",
+   "size": 23474
+  },
+  "img/library/energy/energy-plug.webp": {
+   "sha256": "291b59c790d6437b2d9b731dfd2c520a46b18e5689237341c2948342581d3647",
+   "size": 26170
+  },
+  "img/library/energy/ev-charger.webp": {
+   "sha256": "c8d509f07edab6cf95651cc0fdf9e7a05cfc12a722253033ca723e24f94d8c31",
+   "size": 39392
+  },
+  "img/library/energy/home-battery.webp": {
+   "sha256": "081493e988bf5d3276b5a87ed233c96534ea04a7d9ac5b5fa8d89334750d107b",
+   "size": 18928
+  },
+  "img/library/energy/house.webp": {
+   "sha256": "8b7862581d9f271a84b481ea2c6a6e2cad8965049e07fb7ad234807ae6e567da",
+   "size": 19520
+  },
+  "img/library/energy/smart-meter.webp": {
+   "sha256": "a4620826acb8724db5fb88c18f5381f54329447e2fceb07d6447b9e31cd0fb90",
+   "size": 21260
+  },
+  "img/library/energy/solar-inverter.webp": {
+   "sha256": "a52569cdc59b83e92ab4fd21052f05c1f6b1d6fc48ebbf5c919cd0795500f1f9",
+   "size": 24484
+  },
+  "img/library/energy/solar-panel.webp": {
+   "sha256": "1f1a448ed39edebfa6f0dd4fe5bbf579ba67bcb3f9298676a50c127d71b7e984",
+   "size": 33308
+  },
+  "img/library/energy/thumbs/current-clamp.webp": {
+   "sha256": "55754ad3ceb55058ab76e47f2d9156515967b0199d36e3ac3c996b57d09d2d48",
+   "size": 14590
+  },
+  "img/library/energy/thumbs/din-relay.webp": {
+   "sha256": "b800733460645ec13010d89e786851fe4166c625f91a2f226c5659c8e54b61b4",
+   "size": 11570
+  },
+  "img/library/energy/thumbs/distribution-board.webp": {
+   "sha256": "61d72548c412ab13786392f3acdf48f5fe48068001ef419a25ea9222e617844a",
+   "size": 14124
+  },
+  "img/library/energy/thumbs/energy-display.webp": {
+   "sha256": "450803237d15e1d9bbeebe7e86a198422aa48c91a28565da1dfbf70c712e50ea",
+   "size": 13828
+  },
+  "img/library/energy/thumbs/energy-plug.webp": {
+   "sha256": "3c345fea8df67643c7bb8136f412c685a7de05a705bab1fa4bb6432beb444795",
+   "size": 15072
+  },
+  "img/library/energy/thumbs/ev-charger.webp": {
+   "sha256": "74ebbe708080b23d914dc091310eea010963aa9b0e194bf10739612c8e1bf505",
+   "size": 20926
+  },
+  "img/library/energy/thumbs/home-battery.webp": {
+   "sha256": "a0cbc9db1a1f567e9d8d2e1fbd9bf84ae977ccae608b3f8a5b1a230735f83c1b",
+   "size": 11082
+  },
+  "img/library/energy/thumbs/house.webp": {
+   "sha256": "2712e9e0458155eeaf37395b2761ea45db0b3ad1999eab55c2a70ba9a38fcdfe",
+   "size": 7992
+  },
+  "img/library/energy/thumbs/smart-meter.webp": {
+   "sha256": "62297162121b5b54f03d6673120b965d1b6d66f0129d8ae14266b9317d8359f3",
+   "size": 12590
+  },
+  "img/library/energy/thumbs/solar-inverter.webp": {
+   "sha256": "2c70be0513163a1afa6fddfdb8aac41fd35bca16b6c7d2d2fb5e762f6b317f94",
+   "size": 14302
+  },
+  "img/library/energy/thumbs/solar-panel.webp": {
+   "sha256": "f2874b70e8ea6e638e715e4fe9da2188a28c18d2dcd4950198222e75492104d5",
+   "size": 17842
+  },
+  "img/library/lighting/cage-pendant.webp": {
+   "sha256": "79758c7dc1c1b42f0e0bb0ed4505835dd31cdd2a6185dd73d42db7ed2640cb5c",
+   "size": 42952
+  },
+  "img/library/lighting/ceiling-light.webp": {
+   "sha256": "11cb990643ee16849ad7962484d9e193609b7a077a5deac61defd15f75998f2b",
+   "size": 19526
+  },
+  "img/library/lighting/cluster-pendant.webp": {
+   "sha256": "afa64dcf6ae8361c357e875deb77867e8d45e0852c1e32e2e73dd9cee5c5a854",
+   "size": 29862
+  },
+  "img/library/lighting/cube-wall-light.webp": {
+   "sha256": "045f9e2c01ef3576e89dc3399b396046235db992657d7b2408267be3226a8734",
+   "size": 23190
+  },
+  "img/library/lighting/filament-bulb.webp": {
+   "sha256": "95702acf443c03c1191182b5e8ed9cfba9b9ed835048593a4bf63941ce32092f",
+   "size": 22582
+  },
+  "img/library/lighting/floor-lamp.webp": {
+   "sha256": "d38a5496fe0cf299522bd48dc486597053f62f1efbcd1292e18d25ac386e9117",
+   "size": 15800
+  },
+  "img/library/lighting/garden-light.webp": {
+   "sha256": "3d2bc689f165d4d6adedb453798241ddc2652846f7fd9eb5910873c88c7a7024",
+   "size": 10032
+  },
+  "img/library/lighting/garden-spot.webp": {
+   "sha256": "6559aa1d713629435ab3e435ba7f859e4923b5b521d072d680c940c5db9f4023",
+   "size": 18496
+  },
+  "img/library/lighting/gu10-spot.webp": {
+   "sha256": "3df9b84f8b85e4b77614260ec97afeda060c4014d76a2403145c64616d5d1d91",
+   "size": 24572
+  },
+  "img/library/lighting/led-floodlight.webp": {
+   "sha256": "97cc97b3f038a9e96c7cfb2fbd60714fa9c9d6eee71a4b0d7ecce856b8d981fe",
+   "size": 24598
+  },
+  "img/library/lighting/led-profile.webp": {
+   "sha256": "c935ed2fa4aedeee922018917553f3d9652a244a34248d845d99b73eba16defc",
+   "size": 11708
+  },
+  "img/library/lighting/led-strip-reel.webp": {
+   "sha256": "f69e969aa08bf10f4380d280c7aff126fe9d4155808b7fdb22469bc7a9c00c19",
+   "size": 27032
+  },
+  "img/library/lighting/led-strip-remote.webp": {
+   "sha256": "7e916f17e015ee014371b2a772dbfb9c3b72aef8b6d4c5ae0eff0790a37db1b4",
+   "size": 26344
+  },
+  "img/library/lighting/linear-pendant.webp": {
+   "sha256": "96ab8e07d5f05e147930b8f8a14e49207b21646cd53f656a5b1a18f97b8d231c",
+   "size": 25268
+  },
+  "img/library/lighting/motion-light.webp": {
+   "sha256": "de3c0807e07eaa3e0f4cc55f62ea387ee6bca54463170b35c610b7040c56109f",
+   "size": 21298
+  },
+  "img/library/lighting/neon-strip.webp": {
+   "sha256": "65ad2133f8cccdd9c4708eae357bf037393bade7c726e504f29d84b043d0a09c",
+   "size": 29504
+  },
+  "img/library/lighting/outdoor-lantern.webp": {
+   "sha256": "efa000a908732a1e3118f4fa79b01af564fba303c9cd849ccb57b02990059dd1",
+   "size": 16782
+  },
+  "img/library/lighting/pendant-light.webp": {
+   "sha256": "7fa08ee86afb10413e766f9f49e43e5922c24f862db4f63cda6900b8a22cbf46",
+   "size": 17638
+  },
+  "img/library/lighting/rgb-bulb.webp": {
+   "sha256": "ab6942a7f5fcc2921f9309eaec5d2083e8acfc88fac76cbc973db46c373ce179",
+   "size": 19704
+  },
+  "img/library/lighting/rgb-tower-lamp.webp": {
+   "sha256": "0cb442c38326a4b5ff00ec474d06008fed11689b4edad0b8362251ba29cc5f1e",
+   "size": 16908
+  },
+  "img/library/lighting/ring-pendant.webp": {
+   "sha256": "c1e0c5298726ff5d5a1611de8c4edf4558cfc7daec505f3c86a88e2e2a6a94e6",
+   "size": 37988
+  },
+  "img/library/lighting/spotlight.webp": {
+   "sha256": "c47ecc446f3dbb55ba99145bc816e753b27c7ecef405dce16a4a85cd702e820a",
+   "size": 22654
+  },
+  "img/library/lighting/square-ceiling-light.webp": {
+   "sha256": "078597e13a75026d90301d3e4d9f99ee031d94826473fff9f9987fcac2b53265",
+   "size": 14218
+  },
+  "img/library/lighting/table-lamp.webp": {
+   "sha256": "c06d1fd6e921240bd9cea103777b98b053c94b7367e5aeeb1f0d48f4824ef4f8",
+   "size": 17490
+  },
+  "img/library/lighting/thumbs/cage-pendant.webp": {
+   "sha256": "d7ea75384106e956694a7e622d436956ab96495df95ed9c82aaa13a2ee89b283",
+   "size": 24424
+  },
+  "img/library/lighting/thumbs/ceiling-light.webp": {
+   "sha256": "16b216c0a7926798b38b59ffb857ad9df618c1f18044fa2e47f32d63f766b9b3",
+   "size": 10646
+  },
+  "img/library/lighting/thumbs/cluster-pendant.webp": {
+   "sha256": "14d53d0620721ffed1c025a2e9643fdb86a806b872267df98c0e60834f2819e8",
+   "size": 16754
+  },
+  "img/library/lighting/thumbs/cube-wall-light.webp": {
+   "sha256": "548237dedaffbef56c3fcb605e6ff903d06a22134e8f4bff7c6deacb647d2b39",
+   "size": 13416
+  },
+  "img/library/lighting/thumbs/filament-bulb.webp": {
+   "sha256": "c4a610cc4fdbebb84c583f0f55b0f8ad7dde86a977f73717fdc1fbe3ff01a3ae",
+   "size": 12548
+  },
+  "img/library/lighting/thumbs/floor-lamp.webp": {
+   "sha256": "a6562d751065f200b3c588f4ee940d98aa48327f2eeede042229120106139df3",
+   "size": 13184
+  },
+  "img/library/lighting/thumbs/garden-light.webp": {
+   "sha256": "f8ecd3e38c9b534191856634ce12e564c112be5551bf4d8eb239afc050304ac0",
+   "size": 5868
+  },
+  "img/library/lighting/thumbs/garden-spot.webp": {
+   "sha256": "20fbe607a7a722a263f9dfcefdf877165f1ce813fb48662c541d3d9331617513",
+   "size": 10474
+  },
+  "img/library/lighting/thumbs/gu10-spot.webp": {
+   "sha256": "07ad816751f34107ad4ee596ec93336c5cd2e668c03caae2a43a259abade4301",
+   "size": 13862
+  },
+  "img/library/lighting/thumbs/led-floodlight.webp": {
+   "sha256": "79f3dde69b2b2c3ecaf028577261ccd5e07d49f4531997d5001103382ebfa96f",
+   "size": 14010
+  },
+  "img/library/lighting/thumbs/led-profile.webp": {
+   "sha256": "86ae45cc13533b0d21862b04862d3a1385bf509982b935c65113cda00f3d2d84",
+   "size": 6598
+  },
+  "img/library/lighting/thumbs/led-strip-reel.webp": {
+   "sha256": "c0c1f434c6135ef9036fbe56367f27519fdd30c2b21dbb44e4249c83ed75b6c4",
+   "size": 14512
+  },
+  "img/library/lighting/thumbs/led-strip-remote.webp": {
+   "sha256": "a6d564e421ecfc932c3c84be6a80cae11abb7a8303e48451cb35245a8a825870",
+   "size": 14400
+  },
+  "img/library/lighting/thumbs/linear-pendant.webp": {
+   "sha256": "7db8dfc808b04b33b59c5dbaf06f54884983b492dab9e7757bdf4c5cf9dcac0a",
+   "size": 14670
+  },
+  "img/library/lighting/thumbs/motion-light.webp": {
+   "sha256": "f00f7372035606e0991520bcc8c270cb33a82cfa149cf9febf98a2563edb099b",
+   "size": 11942
+  },
+  "img/library/lighting/thumbs/neon-strip.webp": {
+   "sha256": "34e9f967eb319f975245a64634ffda28c988d8fda26ad52f2124efb7b3b6f63c",
+   "size": 16344
+  },
+  "img/library/lighting/thumbs/outdoor-lantern.webp": {
+   "sha256": "a44f5df18a40833b9a2f77c795f8872d2c82fe65e524ed1039981d43d3512e8e",
+   "size": 9540
+  },
+  "img/library/lighting/thumbs/pendant-light.webp": {
+   "sha256": "b514fc3153507f368c2d598798ead8914a6a6def79722852a8d692cc23cd570a",
+   "size": 10250
+  },
+  "img/library/lighting/thumbs/rgb-bulb.webp": {
+   "sha256": "1283e86081e68fc25786c9d1bbf30660a8aa3d4808d9e42b5631be2f1b18d88a",
+   "size": 11098
+  },
+  "img/library/lighting/thumbs/rgb-tower-lamp.webp": {
+   "sha256": "f261dd081fd6f11808a4c0be513c035eb941202219626a0f05e128d1a5607d83",
+   "size": 9314
+  },
+  "img/library/lighting/thumbs/ring-pendant.webp": {
+   "sha256": "2b78dc3ee2362373898fa5bfdfa2cf77d0d6190de28bc964fff992fbf9a48750",
+   "size": 21618
+  },
+  "img/library/lighting/thumbs/spotlight.webp": {
+   "sha256": "b25a03d5c9026b347c7ba945883bf895b4cc679e8efb2dcf3d30e3f27165c919",
+   "size": 12630
+  },
+  "img/library/lighting/thumbs/square-ceiling-light.webp": {
+   "sha256": "5568ab167faf22c28b28f484ec97bca7dbe4263d159ec3323c1c323d47f32d9d",
+   "size": 8106
+  },
+  "img/library/lighting/thumbs/table-lamp.webp": {
+   "sha256": "e0d6504eeec4a1b163239213e5553053e518daef82a563ba51bff9f406e64b17",
+   "size": 11578
+  },
+  "img/library/lighting/thumbs/track-spot.webp": {
+   "sha256": "0bd728e731e63fab06c6a2d58c4030084279dd0eb315a2321afc4a287236b3d8",
+   "size": 11532
+  },
+  "img/library/lighting/thumbs/track-spots.webp": {
+   "sha256": "1a941725c476e255707318ad2bd3baab504dc3e2daf514916f7d3b1f597063cd",
+   "size": 14724
+  },
+  "img/library/lighting/thumbs/under-cabinet-bar.webp": {
+   "sha256": "1ff15e503f4d98278d19d70a59fee923c2e60cf3d358fb2805c9f7e2a4983f0c",
+   "size": 9676
+  },
+  "img/library/lighting/thumbs/wall-light.webp": {
+   "sha256": "289dfafc434113325cac750464b106acc6e9a9afdae95bca937bfc56a17fd111",
+   "size": 10320
+  },
+  "img/library/lighting/track-spot.webp": {
+   "sha256": "53be49f77e47cf87e916f3b441d165bb675ddb486beef954412fc3dc6ff08881",
+   "size": 20838
+  },
+  "img/library/lighting/track-spots.webp": {
+   "sha256": "90a34fc73088fa4cee6fb99091683ccf61102ee3e1fc23052d4d003863bfa240",
+   "size": 25420
+  },
+  "img/library/lighting/under-cabinet-bar.webp": {
+   "sha256": "8feca4c5e340d4139ba45e0a110cf3931f617365d81f818fc48208fb6d70cb8d",
+   "size": 17744
+  },
+  "img/library/lighting/wall-light.webp": {
+   "sha256": "3a7432266432b96b145469e1b7a5fd37c0def2b6ebad19b23cbe7fa658c1d16e",
+   "size": 18028
+  },
+  "img/library/openings/awning.webp": {
+   "sha256": "220aa6a53312feba01ebad8d8f6cfc049c8d19df03f836268ca9d5383ff659aa",
+   "size": 21706
+  },
+  "img/library/openings/casement-window.webp": {
+   "sha256": "06660d7d2757c76fd588fc2727bdd372d2f0437fb6b8f61ec08526ede20dfb34",
+   "size": 23570
+  },
+  "img/library/openings/curtains.webp": {
+   "sha256": "814abcdc9b5171137b3b9d1f45d68370977566fec9faa2a1e688a81300994bfb",
+   "size": 29548
+  },
+  "img/library/openings/cylinder-lock.webp": {
+   "sha256": "9b7ec43a86b95f690a903d364ef8df8ba92cbfa2a925844e1ed3a69629ff52f4",
+   "size": 26984
+  },
+  "img/library/openings/door-contact.webp": {
+   "sha256": "e3ca839e5616f858de2454de862bd005337cc8ca4ac8a3c16c37b4c224b72619",
+   "size": 19328
+  },
+  "img/library/openings/french-doors.webp": {
+   "sha256": "bfb3aa58250b26f05916703447c77cb8caedf227d7aa379a40538fc25102b3de",
+   "size": 24534
+  },
+  "img/library/openings/front-door.webp": {
+   "sha256": "c127329b0cc70bd88338f5d1ed022bfe8889d6a9cdcc586709624960c5101caf",
+   "size": 17986
+  },
+  "img/library/openings/garage-door-tilt.webp": {
+   "sha256": "d88752f5190daa458fa5243cb6cfa30c7ec8bc6f90cc2e47ab9ebf1263166e73",
+   "size": 22862
+  },
+  "img/library/openings/garage-door.webp": {
+   "sha256": "4801392cfa308221a3a7d3588304513ba37b9af41a4dbd1e09238d438e7297ea",
+   "size": 17308
+  },
+  "img/library/openings/garage-opener.webp": {
+   "sha256": "e5259944dbf44ff1cca4edfebfbc7103276e602d41a19a1e108bcd233a8661f5",
+   "size": 27600
+  },
+  "img/library/openings/gate-module.webp": {
+   "sha256": "822acdf0b37ef1fb110a22246b5abbd6e54276adeac9768762e193f768420b49",
+   "size": 19910
+  },
+  "img/library/openings/gate-motor.webp": {
+   "sha256": "e20914ec861bf0ffd730b68a38f98f1de7f9a082267863c3e1c219cde9aef428",
+   "size": 20472
+  },
+  "img/library/openings/keypad-lock.webp": {
+   "sha256": "1a3bdc44d8ae846e9e809b76d4683d5ca0c2d54e785f3f454a4f5fa16b0b95f5",
+   "size": 20004
+  },
+  "img/library/openings/pergola.webp": {
+   "sha256": "baa73324928589d75f3b211f61133b4b33d1a3011fc64921c915e83037248a8a",
+   "size": 33742
+  },
+  "img/library/openings/roller-shutter.webp": {
+   "sha256": "62eed0a127f7024eb6d6012b6c6a8db636b6dc7da2336991587e9070bcce00fd",
+   "size": 28298
+  },
+  "img/library/openings/shutter-module.webp": {
+   "sha256": "8bdae8527e2503a77dd3dc801168049dd37dd8b6aaea2c71085e3d0d8b0dff08",
+   "size": 19198
+  },
+  "img/library/openings/skylight.webp": {
+   "sha256": "ed9586bd7b66a1cb3bddadf2c0ab61b2b59689cba86ef8102f400e4c44cf3ace",
+   "size": 28788
+  },
+  "img/library/openings/sliding-gate.webp": {
+   "sha256": "f6fee5290d1cdc1e0e88505c1f27cedb88fabeda7206cc263a93c59b01c018e6",
+   "size": 18096
+  },
+  "img/library/openings/sliding-patio-door.webp": {
+   "sha256": "37a0d9fa54332ca279cdd74aba6faba56287e76a343b7d8e7ff954aaedab3650",
+   "size": 33090
+  },
+  "img/library/openings/swing-gate.webp": {
+   "sha256": "b3eb6497728006c1d32db75344d44ac02ff420233e63de2ee54d7c9f23952493",
+   "size": 31260
+  },
+  "img/library/openings/thumbs/awning.webp": {
+   "sha256": "64fa53042238902dad9caf590295db4550bbccbe24a289115cb5ca561ed2ab78",
+   "size": 12152
+  },
+  "img/library/openings/thumbs/casement-window.webp": {
+   "sha256": "7d0d0e3e2ae23c0897a0cacfb5aae4e2403394ec4bc4f9a9933d7d6b14ce4988",
+   "size": 13556
+  },
+  "img/library/openings/thumbs/curtains.webp": {
+   "sha256": "a243df3d368ce4a2481fc6d58786083987a0da9cd92f14265893095e175fb28f",
+   "size": 17136
+  },
+  "img/library/openings/thumbs/cylinder-lock.webp": {
+   "sha256": "e5af7c763b1ccd986d2670ff90289adf87b565ed1655b5b6f7000219577471c2",
+   "size": 14766
+  },
+  "img/library/openings/thumbs/door-contact.webp": {
+   "sha256": "d945ebb5df07580585de9043fa79437c14d71d06f501e9008f48fcf055412b65",
+   "size": 11770
+  },
+  "img/library/openings/thumbs/french-doors.webp": {
+   "sha256": "2f0a4c81550c883291141cebcc5ebd90cabc0494a88ba5292c0805d29af1cb54",
+   "size": 14504
+  },
+  "img/library/openings/thumbs/front-door.webp": {
+   "sha256": "c33182b1824422abd9dff9f829ffe158ae8290ebdbca942a5036df26b6558448",
+   "size": 11272
+  },
+  "img/library/openings/thumbs/garage-door-tilt.webp": {
+   "sha256": "2c4248410eea4680271b6b540584ae48d5d24e73491e97aeda2c83f2d9569dd5",
+   "size": 13182
+  },
+  "img/library/openings/thumbs/garage-door.webp": {
+   "sha256": "f3b9d977579c16c61c1fbe01f3bdc3e6eb3980fa106957e612ddcff83af11dc3",
+   "size": 10262
+  },
+  "img/library/openings/thumbs/garage-opener.webp": {
+   "sha256": "c7999caf98e14b69ff1245ea6215d3d90419a9b1dc94f2a3bb2ad88ce5149d05",
+   "size": 15148
+  },
+  "img/library/openings/thumbs/gate-module.webp": {
+   "sha256": "952a2d997f9fb8f462107ae71ba16116c6884fc9d5ee6f98062060d6bd8cd70f",
+   "size": 11764
+  },
+  "img/library/openings/thumbs/gate-motor.webp": {
+   "sha256": "1296d25d928edcafeb77b6fa44a339d34de9c5c65cc54c64a47e46d0fa5226df",
+   "size": 12244
+  },
+  "img/library/openings/thumbs/keypad-lock.webp": {
+   "sha256": "5c134d3d65874fd4a959d61025ee559f9e1e9f0a11c4d6afc6e5195750b7bf1b",
+   "size": 11746
+  },
+  "img/library/openings/thumbs/pergola.webp": {
+   "sha256": "bae0bd244d8d38a83c06f47d5e7db91d1f02904ac6580f46f0adc164d82850af",
+   "size": 19118
+  },
+  "img/library/openings/thumbs/roller-shutter.webp": {
+   "sha256": "3bc9c153c9c33ef8449435e3fa461771dade0b84ad14e993c84e37d4ba0606b8",
+   "size": 16422
+  },
+  "img/library/openings/thumbs/shutter-module.webp": {
+   "sha256": "6678da9ddb53cb8b8e60ffe5eb54773178afa3f7670b27c890ca829aa62b6e2d",
+   "size": 11682
+  },
+  "img/library/openings/thumbs/skylight.webp": {
+   "sha256": "d045bcf0c4eefee58c67bc73064718bce2e298b9fc38228cd722b294b4cdb761",
+   "size": 15848
+  },
+  "img/library/openings/thumbs/sliding-gate.webp": {
+   "sha256": "19d02c46cb47ae76ead36ebbab625f56ac88525d273613c9e379bb11de52d839",
+   "size": 10352
+  },
+  "img/library/openings/thumbs/sliding-patio-door.webp": {
+   "sha256": "216d2811b09e407eab5a699ad550a2d5dc60833bb0137dd17874ee81be9d2476",
+   "size": 18720
+  },
+  "img/library/openings/thumbs/swing-gate.webp": {
+   "sha256": "b977e3f5a1aecafa104bcdefa838624f67e33066e1e8085940f32aa0a06af466",
+   "size": 18164
+  },
+  "img/library/openings/thumbs/tilt-window.webp": {
+   "sha256": "3d8694eed52d49d2c72d7c56d56031b2b06458d087afc2a7b4ccc3e2a0da82a3",
+   "size": 17630
+  },
+  "img/library/openings/thumbs/venetian-blinds.webp": {
+   "sha256": "b7facb01a7d89b5b7f762efed39aa86a39122b6d86de51af41cae254bf836732",
+   "size": 20348
+  },
+  "img/library/openings/thumbs/window-contact.webp": {
+   "sha256": "29c9b8beeae0287db1d81deba124b13388574f838498c30c4f8f9f8807cfde7d",
+   "size": 10012
+  },
+  "img/library/openings/thumbs/zebra-blind.webp": {
+   "sha256": "26bb08aecf2c5176cdea7011e7546ed0ad4bfbe7e262aa35d14a3d43b9bd4ec9",
+   "size": 15782
+  },
+  "img/library/openings/tilt-window.webp": {
+   "sha256": "8a91d97aff788f05908018118d455405b628050573bf1778c0af8d6716798fe7",
+   "size": 29922
+  },
+  "img/library/openings/venetian-blinds.webp": {
+   "sha256": "a4ee99a27f3009d6fab41bc7b073ef94f7ac3059211abb9b613bce1acfd32c06",
+   "size": 35144
+  },
+  "img/library/openings/window-contact.webp": {
+   "sha256": "776a1e25429f69c8ef5ac95437a9b24222058fc03bd274db26b210d8624fcf9f",
+   "size": 16636
+  },
+  "img/library/openings/zebra-blind.webp": {
+   "sha256": "93c9b2f36c9e849c93191aa2dc4fe5d8584ec24812435c120fbf727797775915",
+   "size": 26692
+  },
+  "img/library/outdoor/bollard-light.webp": {
+   "sha256": "e613ece93f1cf2a1c530023bc197223b71484e7c535fcac3678b9173529dbfcc",
+   "size": 4378
+  },
+  "img/library/outdoor/camera.webp": {
+   "sha256": "56881185de178b6e9ab6c937a7a4c79e20d4595d70064906c2ea5746217e30bf",
+   "size": 6702
+  },
+  "img/library/outdoor/control-box.webp": {
+   "sha256": "7eb990aa8eddfa7ddd94d1c64188dbeef4fe9d4cff91c9a7e17aaf9dc1dd1b48",
+   "size": 4078
+  },
+  "img/library/outdoor/doorbell.webp": {
+   "sha256": "b33a5ce503eff164b01ccd2c0c1ab71990ea8ba7584ad32b3d2b5b634acf3498",
+   "size": 6030
+  },
+  "img/library/outdoor/floodlight.webp": {
+   "sha256": "694a14720e0c45b089f2fe9a78b522717203a4c8967667f66a30378e60cc1bc7",
+   "size": 8394
+  },
+  "img/library/outdoor/garage-opener.webp": {
+   "sha256": "d614ba3808c36316f6bf71cacd234949ff1bbab9c381052200e994741b1c0d67",
+   "size": 8254
+  },
+  "img/library/outdoor/garden-spotlight.webp": {
+   "sha256": "c8acc74a61c0fc539e0c8d192de2e775cdad9f97fac3ba1984de90c2eb9a92c6",
+   "size": 7230
+  },
+  "img/library/outdoor/gate-motor.webp": {
+   "sha256": "cc6b9eaa89f4839c75fdaf7f7df385971d7bb08a192a20ff341a775dd03f3fc7",
+   "size": 5360
+  },
+  "img/library/outdoor/hose-reel.webp": {
+   "sha256": "9d9faa346a9a313ec5f585b836c0afe706ed4b6d635538793a1111489a01c022",
+   "size": 6788
+  },
+  "img/library/outdoor/hvac-unit.webp": {
+   "sha256": "32cee5561bb4e1862d3ddea4354aa8ef39449f660644f229ab97178ac099301c",
+   "size": 10420
+  },
+  "img/library/outdoor/irrigation-valve.webp": {
+   "sha256": "e425d4c12b2bfdc749e1360dad5cea0b4876437a46d0733c215d516e2d87d8c3",
+   "size": 7552
+  },
+  "img/library/outdoor/junction-box.webp": {
+   "sha256": "f076f521a2940ea427a860d503ad50c04006bf1fb7abf056deca22cc7d185ca2",
+   "size": 6842
+  },
+  "img/library/outdoor/motion-sensor.webp": {
+   "sha256": "b0b468506a90664dd6a6f1c76457cbe673205a36c60e605b2765ba63e272f421",
+   "size": 6328
+  },
+  "img/library/outdoor/outdoor-socket.webp": {
+   "sha256": "26ce3ac06632dd7bff58d35c594eb4ab5e5cbb36239eb1767cfec46bce833057",
+   "size": 6576
+  },
+  "img/library/outdoor/pool-filter.webp": {
+   "sha256": "4c14a1dc6f7d4c1ae6b3002d40714c8c5256d714396a3fa16bec5112e9bede58",
+   "size": 9536
+  },
+  "img/library/outdoor/pool-pump.webp": {
+   "sha256": "a8af0f1b19c5ea0c8dd7404c83837c7ba9a27f21458e4b2e97a82f5a1f18877a",
+   "size": 8674
+  },
+  "img/library/outdoor/pool-robot.webp": {
+   "sha256": "f4265f4ef7de1f887e933faac9580bdde58a9e29ac37948f5684ecd05b363f4b",
+   "size": 9478
+  },
+  "img/library/outdoor/pool-sensor.webp": {
+   "sha256": "06116e08fc500bf72f406b8cccbeb8a100d2f6dd959bca1885e4315fc2a07147",
+   "size": 6620
+  },
+  "img/library/outdoor/presence-sensor.webp": {
+   "sha256": "5c7ebf29aa1a75188b2ff5ab7b28439ad543e97062ca6b010577da4a22ba6e1b",
+   "size": 6732
+  },
+  "img/library/outdoor/rain-barrel.webp": {
+   "sha256": "2660b0b343ee0c5eb9bb89cf08add680fc6ce1e7891086b56cd94b1158c43efd",
+   "size": 6340
+  },
+  "img/library/outdoor/robot-mower.webp": {
+   "sha256": "c269e2f81ba17c05e5068187d2280b1f047478f0c325a0bf6d6bc1e68265015e",
+   "size": 8120
+  },
+  "img/library/outdoor/siren.webp": {
+   "sha256": "67a3239000df1c477c69202b4a3d9a7b6df9e2368e6636530b91755eaea78d23",
+   "size": 7252
+  },
+  "img/library/outdoor/thumbs/bollard-light.webp": {
+   "sha256": "f1cdafbdfd80def26e2bcfc1cfdc17e9118ad4107697d7783c1f5eb89e173e2a",
+   "size": 3994
+  },
+  "img/library/outdoor/thumbs/camera.webp": {
+   "sha256": "f37ef1f76e2347c0912ab6a5c8da81664c7e5f87f3e593cee2113bd577f7cc1d",
+   "size": 5898
+  },
+  "img/library/outdoor/thumbs/control-box.webp": {
+   "sha256": "0d085613efa3ef25af87f0f96518201967e35ed486fefcd493e14128ed4bf2b4",
+   "size": 3622
+  },
+  "img/library/outdoor/thumbs/doorbell.webp": {
+   "sha256": "d61790330d10c6cfe94189bc561c26ac5ddd6c2c3c68ad3fbc2d2cace6000758",
+   "size": 5286
+  },
+  "img/library/outdoor/thumbs/floodlight.webp": {
+   "sha256": "376302043d79a099093e005ede6a1b29618b000bdd0811c3ff04421f01b73ecf",
+   "size": 7066
+  },
+  "img/library/outdoor/thumbs/garage-opener.webp": {
+   "sha256": "dd8904790031dbe327f929dcb226fe109f1c0b6d18061aac0ea33d869e2a703e",
+   "size": 7230
+  },
+  "img/library/outdoor/thumbs/garden-spotlight.webp": {
+   "sha256": "2d39121ec8c7f14aca883a8768690c5f01aed980438ca1e5659506724597b9ba",
+   "size": 6344
+  },
+  "img/library/outdoor/thumbs/gate-motor.webp": {
+   "sha256": "ad8457f459f150752720ad0cfe1de8bd7d355c6e3402fc5ccb51a814771974b0",
+   "size": 4772
+  },
+  "img/library/outdoor/thumbs/hose-reel.webp": {
+   "sha256": "6c92aca70d0e953b116b320a82455ead73e615e712c48461743e3114faba298b",
+   "size": 5732
+  },
+  "img/library/outdoor/thumbs/hvac-unit.webp": {
+   "sha256": "5e9881bd0dc9cfa744137f4e145e21493475a763a640422c95fd12319ea172c0",
+   "size": 8176
+  },
+  "img/library/outdoor/thumbs/irrigation-valve.webp": {
+   "sha256": "759a2f4e368b1b5bcc63134d77b084c0cc0de1ffee71b62ed3c66c3f12c7db22",
+   "size": 6502
+  },
+  "img/library/outdoor/thumbs/junction-box.webp": {
+   "sha256": "b8df8b0d072c01a9e6fcd347c893d95d9472f273ab6590845877d461a3e6dff2",
+   "size": 6142
+  },
+  "img/library/outdoor/thumbs/motion-sensor.webp": {
+   "sha256": "0a57d21057824aa1c697edc73461ed5e8db110c72f18896ae1ae7783abac60c3",
+   "size": 5580
+  },
+  "img/library/outdoor/thumbs/outdoor-socket.webp": {
+   "sha256": "042a7d8ef40b091e95887343f6d1fed12049938722beec059074d06548aba25e",
+   "size": 5620
+  },
+  "img/library/outdoor/thumbs/pool-filter.webp": {
+   "sha256": "f266c3f24898806dcd6fc601cfb559e291a995bb633b1ce96eb4ad4cbb19f212",
+   "size": 8552
+  },
+  "img/library/outdoor/thumbs/pool-pump.webp": {
+   "sha256": "6f5a371a7caba56db0b04303cad94db233051a48eede0f69f4878a63bf129ef6",
+   "size": 7402
+  },
+  "img/library/outdoor/thumbs/pool-robot.webp": {
+   "sha256": "c1c84b7dd9b8e170a279260a37efc8eff421c599db413b4efe51849097dd4ac8",
+   "size": 8010
+  },
+  "img/library/outdoor/thumbs/pool-sensor.webp": {
+   "sha256": "807e02457858cce1c48bc992260a1df46b09dbd2fa625a315340eea51bbd61cf",
+   "size": 5868
+  },
+  "img/library/outdoor/thumbs/presence-sensor.webp": {
+   "sha256": "9db04cac944022004f68d4f2c69cf036beac2e321b2ae6b93461d7d16013fec5",
+   "size": 5786
+  },
+  "img/library/outdoor/thumbs/rain-barrel.webp": {
+   "sha256": "c9f809d2d9635c60f1cb2c4d24c22bed8934b39e875e8ca89667c0d600367243",
+   "size": 5542
+  },
+  "img/library/outdoor/thumbs/robot-mower.webp": {
+   "sha256": "a531c6b3922d960ad4fdcda7d2443c9e877b6dfcec28a6bdddc07e57aa55e6fa",
+   "size": 6744
+  },
+  "img/library/outdoor/thumbs/siren.webp": {
+   "sha256": "e5d5b86e813d061ca36ad4412143bce202796aa170ded01d9da90661cf22a4d8",
+   "size": 5786
+  },
+  "img/library/outdoor/thumbs/wall-light.webp": {
+   "sha256": "2f681e99135bd22d2ff25e2edb6a1fbbfbf5763be4edb2d0eceb43bf0367d598",
+   "size": 4252
+  },
+  "img/library/outdoor/thumbs/water-tap.webp": {
+   "sha256": "a17202d37b657d5bf4c786556480e103d6d3b2ee5b93215fca7440f78589c315",
+   "size": 6954
+  },
+  "img/library/outdoor/wall-light.webp": {
+   "sha256": "23645338456e71d0be150bdfcccfa4f32110c1a2a19cb53ef9f3b1fcb307c238",
+   "size": 4784
+  },
+  "img/library/outdoor/water-tap.webp": {
+   "sha256": "ae2dbb004ad83ed4af15c6eb57e3d0fde826723621a099c8ae862f7e21c00a79",
+   "size": 7620
+  },
+  "img/library/rooms/attic.webp": {
+   "sha256": "1b910013c66e18570e8addf736a2780ccd8d1e23e8ea5acab72f0084b07c6570",
+   "size": 15220
+  },
+  "img/library/rooms/basement-lounge.webp": {
+   "sha256": "02e6c9260fd41a3455d7d8226ec307bb17800f6206500f5a710c75a402e8dcb4",
+   "size": 140000
+  },
+  "img/library/rooms/bathroom.webp": {
+   "sha256": "1e5fd5723af2672b34038381c3542ea2bff514c080e8aa2d5ca760f1785caa62",
+   "size": 10502
+  },
+  "img/library/rooms/boys-bedroom.webp": {
+   "sha256": "d3f2be4a14b365466aeb911a6bd7458aa0b50cd97510e0b7682fe5d47cf7393c",
+   "size": 11160
+  },
+  "img/library/rooms/covered-patio.webp": {
+   "sha256": "eae367c0b3b6ccfe90b86288962913176763649e910364efa3053a3e96f25bde",
+   "size": 185798
+  },
+  "img/library/rooms/dining-room.webp": {
+   "sha256": "64d67a59ac8b3671ffc814d7560e599e431541a7502b7be3d9d640dda1a64d02",
+   "size": 12660
+  },
+  "img/library/rooms/entrance.webp": {
+   "sha256": "f611ade48ea6c3e0a67edc6610a0e403a6d21d3118abdfa2e796a553abc62860",
+   "size": 13378
+  },
+  "img/library/rooms/garage.webp": {
+   "sha256": "bde95ba4937457c9b642a93d3ede179356396fa478d5df6acca631f1f1730d4e",
+   "size": 120158
+  },
+  "img/library/rooms/girls-bedroom.webp": {
+   "sha256": "446a769474610e0baba77a5e897c45bd3659aabbae55e97b92ee3b6b146824c8",
+   "size": 10094
+  },
+  "img/library/rooms/guest-bedroom.webp": {
+   "sha256": "e905eb8f234eadf938c1dd448b8c1b3238331c4cf912fb28cfb6f643baea32f1",
+   "size": 8370
+  },
+  "img/library/rooms/hallway.webp": {
+   "sha256": "116de899c51080047c2e7c9b04813ca6158ced0c1a1bf71bb655031355060383",
+   "size": 11104
+  },
+  "img/library/rooms/home-gym.webp": {
+   "sha256": "f1e93a568facd4cce4337eda6a7e3c8ffac2ab052115a6608d3f9f24d24196e2",
+   "size": 147484
+  },
+  "img/library/rooms/kitchen.webp": {
+   "sha256": "9bb83b913ea46873e92dad8cfb31d31abd5b3e3a409f1a76a0e5d2adf89ac7bd",
+   "size": 9324
+  },
+  "img/library/rooms/laundry.webp": {
+   "sha256": "eed71670559ff207a5e799d5419cc2ea2c09ca41ac0222f8b25d28f0d668ceeb",
+   "size": 13798
+  },
+  "img/library/rooms/library.webp": {
+   "sha256": "c97d2aaccaaf9e50eb4328ace04994e7052da743184ca2f7cdd0363d13adcb88",
+   "size": 170470
+  },
+  "img/library/rooms/living-room.webp": {
+   "sha256": "60a3acd891e6a8890650c5a122b00f74ca51da55580868bad7a05dc388ff0763",
+   "size": 9038
+  },
+  "img/library/rooms/music-room.webp": {
+   "sha256": "6eb1e1cc65964a1d24e34cb0bd6a619da73d78fcf7ac8c1658d1c85626b3291b",
+   "size": 137808
+  },
+  "img/library/rooms/office.webp": {
+   "sha256": "687de08fbb77191a6d232edba9dcd6b900304b62e5c5564f61fc71a09117e818",
+   "size": 10524
+  },
+  "img/library/rooms/pantry.webp": {
+   "sha256": "2a068e90c6f5d8d2ce0a9e00f22721d0933cfdbe9617238abb88c61e14f701e6",
+   "size": 188862
+  },
+  "img/library/rooms/parents-bedroom.webp": {
+   "sha256": "4ab504e7042d9d423fc74f7b5e335e082fc0c16957d2f222b2788b3034955049",
+   "size": 7858
+  },
+  "img/library/rooms/playroom.webp": {
+   "sha256": "87adbd0c29f8d6f40cd92e9a37af57dee53c4d9717da46760974b37b04ea5f6a",
+   "size": 132528
+  },
+  "img/library/rooms/shower-room.webp": {
+   "sha256": "a2ec747b0198c42e1cd3dbf3cd54b048e52e2a05f5826d43787ceffc943067a6",
+   "size": 7680
+  },
+  "img/library/rooms/staircase.webp": {
+   "sha256": "c6eb1c9f01d29cc192b43957b424a99e8ce6cb58425ed3b130389c4efea46314",
+   "size": 118802
+  },
+  "img/library/rooms/study.webp": {
+   "sha256": "72ad51b282cacc7b07ad4d784514cd967bd33567351392734514db59b4ab8f95",
+   "size": 14080
+  },
+  "img/library/rooms/thumbs/attic.webp": {
+   "sha256": "993d39d70e1c667b811985245373d7f04d79d0031cdc8406eab19f513995dbc6",
+   "size": 8626
+  },
+  "img/library/rooms/thumbs/basement-lounge.webp": {
+   "sha256": "d8b82cac7e15c233d980b4a13291cab6098b4aa3f29c3cf0a3d16eac788ea9ec",
+   "size": 10974
+  },
+  "img/library/rooms/thumbs/bathroom.webp": {
+   "sha256": "86020e6578cda98a60d935d841903c0344d5cf3cfec5e1da0ad4dd7f2e417163",
+   "size": 6156
+  },
+  "img/library/rooms/thumbs/boys-bedroom.webp": {
+   "sha256": "58d85d58972b38053f2354817a641bc03ae68c1a2d45cda52baa5a3de8491ccb",
+   "size": 6490
+  },
+  "img/library/rooms/thumbs/covered-patio.webp": {
+   "sha256": "c60957937b1fc299a4edb8d42bd86ff06270d5500a6ecec0a9947c15ab1c9f1d",
+   "size": 13254
+  },
+  "img/library/rooms/thumbs/dining-room.webp": {
+   "sha256": "997b2aedd24c1b0d1e53d31dce1ea1f7f643409326c8b2d5509dae8d0afa7c31",
+   "size": 7314
+  },
+  "img/library/rooms/thumbs/entrance.webp": {
+   "sha256": "4f41b99d304605d10d7974f2ba01989aba11ef469146640d09ae3e19c92fdf9d",
+   "size": 7666
+  },
+  "img/library/rooms/thumbs/garage.webp": {
+   "sha256": "6aed8b9041cdcf97a3000da3cecd2f0f87c76527b013974df36cd2075cd4b197",
+   "size": 9106
+  },
+  "img/library/rooms/thumbs/girls-bedroom.webp": {
+   "sha256": "793a4b86280b1a3ea740ba63dbe0cf014fde72e0faa06f571f3f022ab4404b45",
+   "size": 5738
+  },
+  "img/library/rooms/thumbs/guest-bedroom.webp": {
+   "sha256": "b01317ba404f5c00ff92e73eed63254b98032919eda55913828d20e8a10a5e5f",
+   "size": 4874
+  },
+  "img/library/rooms/thumbs/hallway.webp": {
+   "sha256": "39ef2fe8bdbabd8ac7ebb852e7a002424f44b519ba75e14350786af2cd44a8ca",
+   "size": 6564
+  },
+  "img/library/rooms/thumbs/home-gym.webp": {
+   "sha256": "d2af32c1d60a7cefca94bf709330e21787e59bb38c3e0262cbd0645e1991d459",
+   "size": 10666
+  },
+  "img/library/rooms/thumbs/kitchen.webp": {
+   "sha256": "5108c1733a166a8c20dc83bd73cc42ab8b5a9293b0ce4e5256d14d5f9d735b7b",
+   "size": 5674
+  },
+  "img/library/rooms/thumbs/laundry.webp": {
+   "sha256": "cd80279383ed01c67e3baf31418968c05aa631d2b63983270b80c0873809ca27",
+   "size": 7516
+  },
+  "img/library/rooms/thumbs/library.webp": {
+   "sha256": "1b7a7c73f35164b978c269027f6c0bdd1691bc1dfea2bead1a8eb19e2848dc87",
+   "size": 14570
+  },
+  "img/library/rooms/thumbs/living-room.webp": {
+   "sha256": "753b121a7ba72348461f031fff7032a9403d07f6f6761a17998428c9c0288cec",
+   "size": 5238
+  },
+  "img/library/rooms/thumbs/music-room.webp": {
+   "sha256": "5f00eb6635deff27ed6fd79828f52d57862b4a6df360b1e2df6657491356ce0f",
+   "size": 11462
+  },
+  "img/library/rooms/thumbs/office.webp": {
+   "sha256": "d1f488f50aab4617e1566ed4d41c50637cd7d7b6d82d7b1f7c950978b3f5585f",
+   "size": 6038
+  },
+  "img/library/rooms/thumbs/pantry.webp": {
+   "sha256": "d22e2fe8ebcd191fb6a88c184451756c3d2806b21fa0ad976c3eea6a5a6300d1",
+   "size": 15228
+  },
+  "img/library/rooms/thumbs/parents-bedroom.webp": {
+   "sha256": "ee3eb8e0cd227ccc80159aac3597274d64e64d02be5d895548931a76c042d8a0",
+   "size": 4556
+  },
+  "img/library/rooms/thumbs/playroom.webp": {
+   "sha256": "3807b317bcaa131b1918103f742d3a6b8a23be88a9d92efecce919974429439f",
+   "size": 11268
+  },
+  "img/library/rooms/thumbs/shower-room.webp": {
+   "sha256": "d293429383fdfebb87fca9247be2525426b9c8fcffdf6eb082bd31baf6ecbfa8",
+   "size": 4322
+  },
+  "img/library/rooms/thumbs/staircase.webp": {
+   "sha256": "2bed347abc17e910ae8dc7d3ecfcdec3fd3931c7446b8ebc625b7a299d76707a",
+   "size": 10828
+  },
+  "img/library/rooms/thumbs/study.webp": {
+   "sha256": "8fb885c17f6cd5611ae3e0e35d8a394c1326fd8cddd5cec89cd71b26331beeb6",
+   "size": 8386
+  },
+  "img/library/rooms/thumbs/toilet.webp": {
+   "sha256": "2dea8e333052e4061e8ce1a7651b98c812a8dc2be4e8e73deb628a71a37dfe7e",
+   "size": 3868
+  },
+  "img/library/rooms/thumbs/walk-in-closet.webp": {
+   "sha256": "4d313e189a11c3c3d14a00255411601ff1e569cf3322d55f8a3b1e0e5d7bdf54",
+   "size": 12240
+  },
+  "img/library/rooms/toilet.webp": {
+   "sha256": "cde917c18a6574b67d73f35399e4fd7379a3b239dd9154e66bec349d288472fa",
+   "size": 7046
+  },
+  "img/library/rooms/walk-in-closet.webp": {
+   "sha256": "805ea93e92e34b1ac48e0cc4c024df4552d6d967b2694558d820a3fabdcb9365",
+   "size": 130238
+  },
+  "img/library/security/alarm-keypad.webp": {
+   "sha256": "83ac7d4b81bfbcf0e0cb520a5e37b72da530133070f27083f70d142048c78f38",
+   "size": 20988
+  },
+  "img/library/security/alarm-siren.webp": {
+   "sha256": "f6e94aafd5b81a27b33a43f24cda8d61d5b9a3368f604ad2306d64668f2947dd",
+   "size": 24802
+  },
+  "img/library/security/co-detector.webp": {
+   "sha256": "bdb50004ead21052e1199a60257465165c48511cf7d407a42d42cc8ef0d49fe6",
+   "size": 22964
+  },
+  "img/library/security/doorbell-chime.webp": {
+   "sha256": "b1de4186114f8d584f00377e0f20d4a8ea3b24a032db70f5b51830b18279a971",
+   "size": 27650
+  },
+  "img/library/security/glass-break-sensor.webp": {
+   "sha256": "83e2a1cefcd59c7ac9b238b6e4ce18d0757af3d3bbd9e5aab483f23730da0084",
+   "size": 16938
+  },
+  "img/library/security/indoor-camera.webp": {
+   "sha256": "45f07852a142a27202b38d087add0643ac14ed2e21e1fa9177f899636ac10c48",
+   "size": 25208
+  },
+  "img/library/security/key-fob.webp": {
+   "sha256": "cc8819e7347da71202cac55d8abe0fe980f17f2c05b8b200abc7acebaf747e8a",
+   "size": 21730
+  },
+  "img/library/security/outdoor-camera.webp": {
+   "sha256": "286c6da7a14aa9adc1acd7c7ef0172583970b68b5c1b7d66924194a5d5e3a4b1",
+   "size": 22418
+  },
+  "img/library/security/panic-button.webp": {
+   "sha256": "6a6171f04372d70d5a1e002322e727bb4b993d46d7b5900af766875096755839",
+   "size": 22306
+  },
+  "img/library/security/siren-beacon.webp": {
+   "sha256": "63d0111c34745387ec1e336cea066df11019f893899cbec3da6be674799c342e",
+   "size": 31392
+  },
+  "img/library/security/smart-door-lock.webp": {
+   "sha256": "a7ff176de37cb19de570f210780329d65a35b1cbed3588d26529fa3d9232b2aa",
+   "size": 21374
+  },
+  "img/library/security/smoke-detector.webp": {
+   "sha256": "7f5516f6868abd4fdd865e7bc9f952580ef53197f9dbe9e71ae16a08e2d94c22",
+   "size": 23626
+  },
+  "img/library/security/thumbs/alarm-keypad.webp": {
+   "sha256": "75abcd6542fc0b12a7ab65b390abb9f6e115ef84f607aa467138bc88435d8bd3",
+   "size": 17070
+  },
+  "img/library/security/thumbs/alarm-siren.webp": {
+   "sha256": "88ee7d7412923a0cc391a01f926decb20474dfb766a825baba70174f28909630",
+   "size": 13914
+  },
+  "img/library/security/thumbs/co-detector.webp": {
+   "sha256": "2327e13e6b916f8ac7f1b73688254e82ed40036d47688c5e5ba7dc6ef117ee9e",
+   "size": 12820
+  },
+  "img/library/security/thumbs/doorbell-chime.webp": {
+   "sha256": "ed41c3dc83ccef2b97140152adb2192eb6889c3278e77a56077c499e180fed00",
+   "size": 16912
+  },
+  "img/library/security/thumbs/glass-break-sensor.webp": {
+   "sha256": "c315797b5c252c393f13dd9a80be33141de878fb91f04b769884bee9724c3e1a",
+   "size": 14112
+  },
+  "img/library/security/thumbs/indoor-camera.webp": {
+   "sha256": "88683ed41acdbbd08db71ea90cd68dc9e9ed9f67d1d9cf5b2ce9df53bc922761",
+   "size": 16272
+  },
+  "img/library/security/thumbs/key-fob.webp": {
+   "sha256": "7dc8c93f84c3f074bb827c07a6559d7906f05ce8190e508272a9832bb235e152",
+   "size": 13862
+  },
+  "img/library/security/thumbs/outdoor-camera.webp": {
+   "sha256": "ec92bd2407f75bf0f0b19c96119b738ca79bae675a1ea833e9d08dbcac1b9421",
+   "size": 14072
+  },
+  "img/library/security/thumbs/panic-button.webp": {
+   "sha256": "9207de6d4a1adea1a8025ccfdb727bae606d3d773c4717ffce165168ef4c289f",
+   "size": 14252
+  },
+  "img/library/security/thumbs/siren-beacon.webp": {
+   "sha256": "0686c43abe4d27ffdc405b86701e8a63339df436f505ad57ca240ad78e7928e2",
+   "size": 19128
+  },
+  "img/library/security/thumbs/smart-door-lock.webp": {
+   "sha256": "a8fca292b545c531a49b262516c574de12ef7e36e41b33fdb6132d6502a48e2d",
+   "size": 14642
+  },
+  "img/library/security/thumbs/smoke-detector.webp": {
+   "sha256": "ca90be0ffb6e8fda6a4e43528213aa4e751485ec117562166b3e81648449d301",
+   "size": 13152
+  },
+  "img/library/security/thumbs/video-doorbell.webp": {
+   "sha256": "17ffd4e714a15a874b7ee182c2861ac3cbe02763ce9bba81e6ee2922da7c8f34",
+   "size": 9488
+  },
+  "img/library/security/video-doorbell.webp": {
+   "sha256": "7979e3b1929b3d43ac73465627eb39e1d88c22d648aa1b2d49a473230ea61f5f",
+   "size": 14818
+  },
+  "img/library/sensors/air-quality-sensor.webp": {
+   "sha256": "2a26388c67784a67f12470f72fefd5ecf3c76aefc5a8b47dc1c90bd466a8f787",
+   "size": 27764
+  },
+  "img/library/sensors/climate-sensor.webp": {
+   "sha256": "7a0b72b401e08d421734b83964015321528923ed6667e7a995c9343382eac953",
+   "size": 18832
+  },
+  "img/library/sensors/co2-monitor.webp": {
+   "sha256": "d1310d95e2af8cb6af9f85533c6e11ddd0a38904f285f627d942d572c85f5e07",
+   "size": 18072
+  },
+  "img/library/sensors/contact-sensor.webp": {
+   "sha256": "703c57d7fd00b88b2d7813b2f624a5cfe17fbd0368a0bb093c12c0577f353a8a",
+   "size": 13792
+  },
+  "img/library/sensors/humidity-sensor.webp": {
+   "sha256": "58f6570f935fc1b4d4ec488447e2a9b307eb530d7495adcaa538cf3b97d8d717",
+   "size": 31564
+  },
+  "img/library/sensors/indoor-siren.webp": {
+   "sha256": "0a6e1936fba3e5c5f37e6eb35f16d1f9cd629c5e71a2c36289b011d33ecd8eaf",
+   "size": 30474
+  },
+  "img/library/sensors/leak-sensor.webp": {
+   "sha256": "6fe63b13f61ef6b6b66d4bb9f7abbda5c4f127835f529ab221cb609f0c93ed83",
+   "size": 17020
+  },
+  "img/library/sensors/light-sensor.webp": {
+   "sha256": "75b098c77db70cd186be8839d05067556701af2481e36fa463628fd08c5000e4",
+   "size": 16802
+  },
+  "img/library/sensors/motion-sensor.webp": {
+   "sha256": "b031c70593741cf3d28a00afe242000fe1b540a2af247757b9b50a243246f600",
+   "size": 21156
+  },
+  "img/library/sensors/presence-sensor.webp": {
+   "sha256": "89a22c5d9d9b14a43e1b445ec9cd48312da3a8b154eedf37a1dfbe7730aa4dba",
+   "size": 15612
+  },
+  "img/library/sensors/smart-home-hub.webp": {
+   "sha256": "d8874ed4d1c610c186baea79e457aa06477555b97684a45336427185bfe515df",
+   "size": 19604
+  },
+  "img/library/sensors/thumbs/air-quality-sensor.webp": {
+   "sha256": "c4810cbd43ccb84404f3d3a77f299ec7fc6adc62dadbdb9187dbe8de1db3f3fe",
+   "size": 17022
+  },
+  "img/library/sensors/thumbs/climate-sensor.webp": {
+   "sha256": "3bc8bc81362f4e13acc696717b1b4a51095231ac49b7fc7a73b5911d77b14e0e",
+   "size": 9882
+  },
+  "img/library/sensors/thumbs/co2-monitor.webp": {
+   "sha256": "cf11fcbc8189710f505b614bb587faabc2435bff5c1e90c7692ba69996b62c12",
+   "size": 10138
+  },
+  "img/library/sensors/thumbs/contact-sensor.webp": {
+   "sha256": "f32f7cd4027696e29e85db3bb2149b52d6ad5ab35e15cbda2374b002547d08e8",
+   "size": 8100
+  },
+  "img/library/sensors/thumbs/humidity-sensor.webp": {
+   "sha256": "05342318a273d2f9903e79eec903f90788764539c4c629024c4d6962e85a4c39",
+   "size": 19252
+  },
+  "img/library/sensors/thumbs/indoor-siren.webp": {
+   "sha256": "23bf4422f1e2d3d515a61efe48b23712265c9f9e0b5d4e46d053c86f7f8f1c21",
+   "size": 18928
+  },
+  "img/library/sensors/thumbs/leak-sensor.webp": {
+   "sha256": "555b2c9c734245361f8dfbc4be4cf9a535890ffa9dba9955843492117b74c6d4",
+   "size": 9618
+  },
+  "img/library/sensors/thumbs/light-sensor.webp": {
+   "sha256": "f02ec6f71b62efaa218348eef3718cbbbc03024791903bfa55d823279a2d89b5",
+   "size": 9168
+  },
+  "img/library/sensors/thumbs/motion-sensor.webp": {
+   "sha256": "bc2b07471129ddbeae4ea09c429de7379644fd8ac13f9f581e2e43049ab061f2",
+   "size": 11968
+  },
+  "img/library/sensors/thumbs/presence-sensor.webp": {
+   "sha256": "21f47e2a8aa26e94cf019f92aaf9284827e02a1e0c58e815f2748b72ca205c5d",
+   "size": 8334
+  },
+  "img/library/sensors/thumbs/smart-home-hub.webp": {
+   "sha256": "e1c5e9b8960b859da37679474b7e84b7f57903a6eb0365733a4d702d5d4b8fe7",
+   "size": 12190
+  },
+  "img/library/sensors/thumbs/vibration-sensor.webp": {
+   "sha256": "7e2dc7a6d7f0b83498fd3e15aaf17991ce79366a2186fc877672d43ca1be764a",
+   "size": 8380
+  },
+  "img/library/sensors/thumbs/voc-sensor.webp": {
+   "sha256": "b4270cc15f560896b31df256fa353d0d371d929a082185e2135bee096c874ed7",
+   "size": 9428
+  },
+  "img/library/sensors/thumbs/water-level-probe.webp": {
+   "sha256": "53c76ea6acf31d2b65d971898eede6e404a9442f999f25a5afed82d63d2e01dc",
+   "size": 17434
+  },
+  "img/library/sensors/thumbs/zigbee-coordinator.webp": {
+   "sha256": "6de809a2d28daa8058a515a624067d1e63cc3cd04e14fee5852c760ffba11ce9",
+   "size": 15256
+  },
+  "img/library/sensors/vibration-sensor.webp": {
+   "sha256": "6fb5ee6722a2dd86938acc69317405aa20a2960f81f644c7eeef27d64de7c234",
+   "size": 14876
+  },
+  "img/library/sensors/voc-sensor.webp": {
+   "sha256": "c5ca6a9e2a45dab382c87446f52f17d148b73936d795b38e85653fe79fd1c858",
+   "size": 16494
+  },
+  "img/library/sensors/water-level-probe.webp": {
+   "sha256": "83cc226529f739a04017565660d901016e5811bec0e81583b51ac6a79c862b07",
+   "size": 28432
+  },
+  "img/library/sensors/zigbee-coordinator.webp": {
+   "sha256": "8382a72b4f97d034853bb412501e3b662cf47bddbd537737bfc45faff9ba7c87",
+   "size": 24812
+  },
+  "img/library/small-appliances/air-fryer.webp": {
+   "sha256": "394bcc9f45c90fb65ba43ada5c827a2f0a6df784b17cab2fddaa5190a0dbade5",
+   "size": 23902
+  },
+  "img/library/small-appliances/blender.webp": {
+   "sha256": "fb61b74791378a14f388fc55e4eb825760b20186c7ad16dc936733833277c424",
+   "size": 28406
+  },
+  "img/library/small-appliances/coffee-grinder.webp": {
+   "sha256": "8083ed819738c751f89ed89db0b9f50e5cf86fd01d186f3ac638b624128bedd5",
+   "size": 23568
+  },
+  "img/library/small-appliances/coffee-machine.webp": {
+   "sha256": "c68c6a49f31ace4984e2c0e2943b2097fdd092d72eeba1c93050ee579f299bb7",
+   "size": 17298
+  },
+  "img/library/small-appliances/electric-grill.webp": {
+   "sha256": "ec511f9b79bb1b896e60ecf7d178620179ef45b1d2ef051213bc5686550670ed",
+   "size": 20584
+  },
+  "img/library/small-appliances/food-processor.webp": {
+   "sha256": "c9e099d8e0ba258a90a2bbfa86fd6ab71fbafe42e94ee6f6f3c7499123490328",
+   "size": 27446
+  },
+  "img/library/small-appliances/ice-maker.webp": {
+   "sha256": "146b826fac81f43fe5b648a52845f4439fe15a2929ff8826de52082620b19269",
+   "size": 26970
+  },
+  "img/library/small-appliances/juicer.webp": {
+   "sha256": "df62272b27397c6cea5dc77ce62a0f30542d85bd1cf43b934e517a1e9640e010",
+   "size": 25480
+  },
+  "img/library/small-appliances/kettle.webp": {
+   "sha256": "47d70e6bc7ebb3667e459b1e4a83f0542541581c223c47fabbb07e7d8fdaef1c",
+   "size": 30626
+  },
+  "img/library/small-appliances/microwave.webp": {
+   "sha256": "4038b060045313802e564af07fd461a5e91184a9246818aa4e9da64aa8a24770",
+   "size": 14638
+  },
+  "img/library/small-appliances/multi-cooker.webp": {
+   "sha256": "a0574b1be5cb442b093d1dc0fc88eee59dc90063255d422c41baa698ee0138ca",
+   "size": 23726
+  },
+  "img/library/small-appliances/popcorn-maker.webp": {
+   "sha256": "1847ad80d18e0c3abedd1400e588784dd7a52d799e85530cc2dac4b98c91c1ed",
+   "size": 28430
+  },
+  "img/library/small-appliances/pressure-cooker.webp": {
+   "sha256": "6480caefe4b1eea9829527868190e6b23838f63ad0603fd1e231538535dfe68a",
+   "size": 25816
+  },
+  "img/library/small-appliances/rice-cooker.webp": {
+   "sha256": "bb56ace427b1a5c91aff3ca8a8f621696e887f8e8eab5b193e2b44c5ee9d621a",
+   "size": 22028
+  },
+  "img/library/small-appliances/sandwich-maker.webp": {
+   "sha256": "bcc84d4f0e8bcb720db36b4da1a729045875f5dc54ed1a4ae169c1767675fe2d",
+   "size": 19284
+  },
+  "img/library/small-appliances/slow-cooker.webp": {
+   "sha256": "3e27481bb9fdf9a8c630d71b549ed411f219416d3d4ab6ac6c42494a8e619408",
+   "size": 22330
+  },
+  "img/library/small-appliances/stand-mixer.webp": {
+   "sha256": "58b413ab461e0fa25a088199d6152e1d0c5a370a1d4bfa2d39fc3e781d130d50",
+   "size": 28812
+  },
+  "img/library/small-appliances/thumbs/air-fryer.webp": {
+   "sha256": "0d63a29413fca34d7b0f41388901a0456d280e985a9fff32f17891321ac7511e",
+   "size": 16532
+  },
+  "img/library/small-appliances/thumbs/blender.webp": {
+   "sha256": "6511ff61c06c418bbcb909f9957715456744d7780152cf841fcc11c80d89260f",
+   "size": 19868
+  },
+  "img/library/small-appliances/thumbs/coffee-grinder.webp": {
+   "sha256": "88a427613956e0b12095414d21fac0b387e9b1decc413556be869203109137b7",
+   "size": 16202
+  },
+  "img/library/small-appliances/thumbs/coffee-machine.webp": {
+   "sha256": "723e5dd611ebabedbbfa569c52a618a43c6f5760b3ca68eff91b76a04a7db122",
+   "size": 13128
+  },
+  "img/library/small-appliances/thumbs/electric-grill.webp": {
+   "sha256": "1ff2d29ddd8e0dba5cae07dd1bc6cb9cdfa50824aac4a844eb37153505800073",
+   "size": 13438
+  },
+  "img/library/small-appliances/thumbs/food-processor.webp": {
+   "sha256": "de413e8955764c062a9487cfd5611d915e2203dbfe760d959ce9effc5ea0c724",
+   "size": 19470
+  },
+  "img/library/small-appliances/thumbs/ice-maker.webp": {
+   "sha256": "8d002f6e5cb758f69356831fdfdeac304fe56dc119df4ca45da1800255df449d",
+   "size": 18314
+  },
+  "img/library/small-appliances/thumbs/juicer.webp": {
+   "sha256": "0633606b1a0d790240f8bd37917b088cdb3919cadad9b6301695c76994fc4ed3",
+   "size": 17410
+  },
+  "img/library/small-appliances/thumbs/kettle.webp": {
+   "sha256": "ff0a1a072bd06c8c7c99d49f54f7365e0428c857ef1c59241de0aab7a8cd5736",
+   "size": 21470
+  },
+  "img/library/small-appliances/thumbs/microwave.webp": {
+   "sha256": "3c0f6ded12aac52713f161b6a15ae0615382a3fcbf31310549da582409a33aa4",
+   "size": 9450
+  },
+  "img/library/small-appliances/thumbs/multi-cooker.webp": {
+   "sha256": "90037505b93e6e5b3e2124cbd040bc27cf0405cc41f35d2b90b1dbd49113ec3d",
+   "size": 16302
+  },
+  "img/library/small-appliances/thumbs/popcorn-maker.webp": {
+   "sha256": "abf9c23c9486645f0c695f1e2870607493d0051dfbaae5e96a1f5c39cd729a40",
+   "size": 18686
+  },
+  "img/library/small-appliances/thumbs/pressure-cooker.webp": {
+   "sha256": "58c58d0c923e6d4f589c7db980ecbe3b8576ce4f52f656a41ad4c252fd9e39ba",
+   "size": 17484
+  },
+  "img/library/small-appliances/thumbs/rice-cooker.webp": {
+   "sha256": "e4471a57f28bc4ba629aa41bf9383364a1f50fb27198c9277b3dc0550ee96ef1",
+   "size": 15046
+  },
+  "img/library/small-appliances/thumbs/sandwich-maker.webp": {
+   "sha256": "7bd39a2228ca3c020094233a095061caba5e0672164d2d15668bd0222a9c433d",
+   "size": 13134
+  },
+  "img/library/small-appliances/thumbs/slow-cooker.webp": {
+   "sha256": "7073e704059c1e3c4725840d1fef819066c35e27e999d735774f50c0720de3ca",
+   "size": 15288
+  },
+  "img/library/small-appliances/thumbs/stand-mixer.webp": {
+   "sha256": "330f7362b7602ca12f6bbccd469111b58076855c8cc329e55ecb51531bc94142",
+   "size": 19896
+  },
+  "img/library/small-appliances/thumbs/toaster.webp": {
+   "sha256": "e7175165e57ea8bc919c2a83ac052f4ed311ffc47075ad221b5e25f05a3f40da",
+   "size": 16176
+  },
+  "img/library/small-appliances/thumbs/vacuum-cleaner.webp": {
+   "sha256": "5e258c3631838f9ed42ad9588964f4832f8f7072ac685cbc8394368966fb085d",
+   "size": 24996
+  },
+  "img/library/small-appliances/thumbs/waffle-maker.webp": {
+   "sha256": "1675c39c38ccb468dc68fd26b622a64dad9edc299ceed478927a8e0d40b0872e",
+   "size": 22066
+  },
+  "img/library/small-appliances/toaster.webp": {
+   "sha256": "33dd480648abe44cd57fd6c5d70550b11a859805eeee6e9f7b7a58254ed4b86e",
+   "size": 23940
+  },
+  "img/library/small-appliances/vacuum-cleaner.webp": {
+   "sha256": "cdd76f453cdcd07f8ea8012302eb8ac2e25eb9b95e0259f751bd71689780fa55",
+   "size": 37354
+  },
+  "img/library/small-appliances/waffle-maker.webp": {
+   "sha256": "cf31e1de74f46b283494ecdbf403e713896719f5db160eba65d346778120d1d5",
+   "size": 33086
+  },
+  "img/library/smart-home/air-diffuser.webp": {
+   "sha256": "a746be27bb8910f528c5f8f03e1fed0a0e18d0d47a4bdfdf6786f770aaea83ab",
+   "size": 22158
+  },
+  "img/library/smart-home/air-purifier-compact.webp": {
+   "sha256": "470287d410255f115d6649d1900e207a46cce941d8347878decc79d6a847c51c",
+   "size": 19282
+  },
+  "img/library/smart-home/air-purifier.webp": {
+   "sha256": "1f9681e6db51876257763eea24d09feea06d7e79fb6afecfdd1d41270baae844",
+   "size": 17484
+  },
+  "img/library/smart-home/aroma-diffuser.webp": {
+   "sha256": "0953ba6b3987e82f9b7cd6f4063df7d29be49c6c56341b4bc105464008e17116",
+   "size": 22606
+  },
+  "img/library/smart-home/dehumidifier.webp": {
+   "sha256": "cf9ea5c61607e8a2180818ecb632c1a52ad0b3924db53fce8870c811d249e309",
+   "size": 24656
+  },
+  "img/library/smart-home/desk-fan.webp": {
+   "sha256": "acae555aef2d676b53372ad0443e9c35bef78d644acc9ffc3ccd3126cb5ed1f0",
+   "size": 27778
+  },
+  "img/library/smart-home/electric-blanket.webp": {
+   "sha256": "165a7465cf05b2202bc4e534a5ad6cbd8d5aabeed511e7d7e11e1bf2a2532be2",
+   "size": 26896
+  },
+  "img/library/smart-home/electric-heater.webp": {
+   "sha256": "19eeb498cb519dc3eba36ecdc7992f50b4133290f69abf1b52e7775554c93dee",
+   "size": 27436
+  },
+  "img/library/smart-home/humidifier.webp": {
+   "sha256": "e3e36d2522164d6f743f8fd4766ce414d95ae86d4473af2b00dec24f8eff2e04",
+   "size": 23380
+  },
+  "img/library/smart-home/litter-box.webp": {
+   "sha256": "5bac68bd115a8a12797111a567eafdbc314f50b43cb199c8c6dab830ac12ec20",
+   "size": 20306
+  },
+  "img/library/smart-home/nas.webp": {
+   "sha256": "b3743f8c09a44f40ba61d4073e062f9d9b9ad409537719b5ef7ce529d52abd54",
+   "size": 16360
+  },
+  "img/library/smart-home/oil-radiator.webp": {
+   "sha256": "6b718b45c036adf656723e1288769bfe5374bbf99bdcd261157894be85d17731",
+   "size": 23860
+  },
+  "img/library/smart-home/pet-door.webp": {
+   "sha256": "9dd5679e58481e1dcee63b499ea96566cd9fb2ab3060bf8d2c1322d0033327a2",
+   "size": 15212
+  },
+  "img/library/smart-home/pet-feeder.webp": {
+   "sha256": "78b56e1c4b461c64248438340e28c95be671caa3014246ffd6bc1e707e9b61ff",
+   "size": 17978
+  },
+  "img/library/smart-home/pet-fountain.webp": {
+   "sha256": "b576f3a0a66d4b329de8f5f1a87dab3931303f82dc90ebb12a6357fb4ffdbd13",
+   "size": 23806
+  },
+  "img/library/smart-home/printer.webp": {
+   "sha256": "b195875fac6142058eba084a1b18cf7ee64e0dc29c43f53f1695bc6a90429de0",
+   "size": 18674
+  },
+  "img/library/smart-home/projector.webp": {
+   "sha256": "48b6c1a47033b0a6b9b91acc3d675600fe8417641bc85944769efc56a0b6f7d6",
+   "size": 17594
+  },
+  "img/library/smart-home/robot-vacuum.webp": {
+   "sha256": "ca05a6d851d137b1deb0f0f5ec5fd664f98dc161e7d81a798ef44f793264fc65",
+   "size": 19662
+  },
+  "img/library/smart-home/router.webp": {
+   "sha256": "76115588b63d63b43c2d37705200542a6d834caedf2c26a91b313c551b1c0ce7",
+   "size": 19016
+  },
+  "img/library/smart-home/scanner.webp": {
+   "sha256": "2f8bf8cd87469964bf163bbf194e957fee934998411c4675417270a96ead1503",
+   "size": 19612
+  },
+  "img/library/smart-home/smart-radiator.webp": {
+   "sha256": "d67803ced11a6c7d195208dd507d6c7d23b7feeed329258ca62561a459d42358",
+   "size": 19090
+  },
+  "img/library/smart-home/smart-speaker.webp": {
+   "sha256": "530c261cfb9c460de8463a0b3153803495b4e61471d464c63a9e1cd9cd40fac3",
+   "size": 17834
+  },
+  "img/library/smart-home/tankless-water-heater.webp": {
+   "sha256": "09683679d4cf38531640d4b431e5002e0b13a142f63946dba70763b8e766bbcb",
+   "size": 17412
+  },
+  "img/library/smart-home/television.webp": {
+   "sha256": "2942e03045a444c54087eca59a039df5a2fb6529cc5a77eb3dac455d0d1354a2",
+   "size": 17202
+  },
+  "img/library/smart-home/thumbs/air-diffuser.webp": {
+   "sha256": "0dc9f19e1f37246e98f687dd67aa7bb8a905c999c0125f84ed7b5932b10bbc40",
+   "size": 12546
+  },
+  "img/library/smart-home/thumbs/air-purifier-compact.webp": {
+   "sha256": "e53708fc7d805601c80af75b96087e1759e37f9e8babcae636737d76e9e1509c",
+   "size": 10506
+  },
+  "img/library/smart-home/thumbs/air-purifier.webp": {
+   "sha256": "d81b34cbd16b2f12fce2b01b9cdd98e8ab867dcdfc5a7d4c0bee260b42f2c5e0",
+   "size": 11182
+  },
+  "img/library/smart-home/thumbs/aroma-diffuser.webp": {
+   "sha256": "afda1d3be56cd21887f3ca32735d2d575064b2cda1578b294dedf62963a92c5a",
+   "size": 12516
+  },
+  "img/library/smart-home/thumbs/dehumidifier.webp": {
+   "sha256": "6b3b340135f7f4e0ac00ee99e0333e9b514887e63109a50d96cb8a2ad1af55d8",
+   "size": 16036
+  },
+  "img/library/smart-home/thumbs/desk-fan.webp": {
+   "sha256": "de29702153d50b136d7cf681e8049e0360e5146067c89802a0bd7b517b70202c",
+   "size": 15506
+  },
+  "img/library/smart-home/thumbs/electric-blanket.webp": {
+   "sha256": "2bf6d054f2065d5b6531c4c3481713ad4d2a2f9e3bb75838fe1c069bb136907d",
+   "size": 17516
+  },
+  "img/library/smart-home/thumbs/electric-heater.webp": {
+   "sha256": "66d8cf733fcbd1bed0ebc3905db04db14211d3a8229bff074925b66bc1aa2e01",
+   "size": 17880
+  },
+  "img/library/smart-home/thumbs/humidifier.webp": {
+   "sha256": "62a75701c2fa61e0e80e3f7de0d9410c3dbb614666a11d9cb6ea085af0314a85",
+   "size": 13172
+  },
+  "img/library/smart-home/thumbs/litter-box.webp": {
+   "sha256": "647d5ab6c305315931fda45b93b0172f238a282660bce7eff219a960ffb98a66",
+   "size": 11396
+  },
+  "img/library/smart-home/thumbs/nas.webp": {
+   "sha256": "f7bfba7d6a6b8c09712c14e26b789110914ab22b50caa8074533553e7c557065",
+   "size": 11420
+  },
+  "img/library/smart-home/thumbs/oil-radiator.webp": {
+   "sha256": "e95887d255834ac3cd4428572b9a5d790158a0df3b423d3234633d7528d5fdfd",
+   "size": 16340
+  },
+  "img/library/smart-home/thumbs/pet-door.webp": {
+   "sha256": "aa0896d988f20463365f40d8641e0d4baa1b61e7b1c45c4822d1b01f51405849",
+   "size": 8114
+  },
+  "img/library/smart-home/thumbs/pet-feeder.webp": {
+   "sha256": "a4ca63faace83f27162768db4624d9b6c91a29288a849bdd6fb0ad39b7704eb9",
+   "size": 9752
+  },
+  "img/library/smart-home/thumbs/pet-fountain.webp": {
+   "sha256": "dbef9d8519a594da9eb4046eafbbd475cb4123dd8505d08f5f450d8fa540bd20",
+   "size": 13134
+  },
+  "img/library/smart-home/thumbs/printer.webp": {
+   "sha256": "5ef32673675c5b5added4d65829fb46a3da074a6a7049826a2b803ea17dd9557",
+   "size": 12574
+  },
+  "img/library/smart-home/thumbs/projector.webp": {
+   "sha256": "2b9aa70cde84b66fc1eb7a6ad06326c196c851c05e611471a10e5f63cb5b4c03",
+   "size": 12272
+  },
+  "img/library/smart-home/thumbs/robot-vacuum.webp": {
+   "sha256": "f461c493263a90778a6e1da6f3911109812a35dcee7fe79ede8908cc856bb9ca",
+   "size": 13040
+  },
+  "img/library/smart-home/thumbs/router.webp": {
+   "sha256": "932c7795656c97c74ade0339682add8e648efdbbed57f130fe9ee35cddb465c2",
+   "size": 13796
+  },
+  "img/library/smart-home/thumbs/scanner.webp": {
+   "sha256": "b6dcedbf65eb7d5ef050a53443c86aa5a36820c7bc991a6b8066c307723ab0aa",
+   "size": 12942
+  },
+  "img/library/smart-home/thumbs/smart-radiator.webp": {
+   "sha256": "318376df9be09171c7a193fe13f36394831f29006dcf91a86a95c562aeefbd93",
+   "size": 13126
+  },
+  "img/library/smart-home/thumbs/smart-speaker.webp": {
+   "sha256": "34d78adb6cdc86e3af71ad008e4d11d2d4e28cbaf9b5805bbd6e3b8b88e53345",
+   "size": 13932
+  },
+  "img/library/smart-home/thumbs/tankless-water-heater.webp": {
+   "sha256": "d105c9ed740bb0d4383136cec9f3b1c29f2bed41bd186e02585b7a36ef75a92d",
+   "size": 11728
+  },
+  "img/library/smart-home/thumbs/television.webp": {
+   "sha256": "d4d284d0cf3da94bc81e4bbfe29d8e398a1fd6e7af8add46b1c537a6c84eb2f9",
+   "size": 11880
+  },
+  "img/library/smart-home/thumbs/ups.webp": {
+   "sha256": "8479074a2bebba194ab6eeed7d383d2c5e6a3a1a4dcc99dbf6303e90535a8825",
+   "size": 10926
+  },
+  "img/library/smart-home/thumbs/water-filter.webp": {
+   "sha256": "2c6a958a8d7c354ebc0a72895dad786f4a8651a5015cbc73be5341c623cc4fc0",
+   "size": 14606
+  },
+  "img/library/smart-home/thumbs/water-heater.webp": {
+   "sha256": "ffad1b70abbd6dbade67d37e164b677a33fd693cd1f6caf689c6d30b76603daa",
+   "size": 14362
+  },
+  "img/library/smart-home/thumbs/water-softener.webp": {
+   "sha256": "3856eda2a86f11e5d25bb2d7c29e314f8e341f9e1e5c8e2d89dca035f7bafdd8",
+   "size": 10782
+  },
+  "img/library/smart-home/thumbs/wifi-access-point.webp": {
+   "sha256": "ae8242fa971c02c78b5670ac15922a8d376ce679ca35cb6c6ef7a80eaade693b",
+   "size": 12812
+  },
+  "img/library/smart-home/ups.webp": {
+   "sha256": "390c6b965b5e6fd5528b140624295ae97ed802c0558615a2506cafcb7b12d379",
+   "size": 16632
+  },
+  "img/library/smart-home/water-filter.webp": {
+   "sha256": "7b1d9d5d7e19adfeec365c44ac77b45878cc7fb14bc53b30f22bc18cc7c4f082",
+   "size": 20810
+  },
+  "img/library/smart-home/water-heater.webp": {
+   "sha256": "b9abd3a607e25d76775a249527f797e0bf5470b4cfd57d9cb52487b61fcaa106",
+   "size": 22460
+  },
+  "img/library/smart-home/water-softener.webp": {
+   "sha256": "dc1dde7199ad985a379d0822ae0a6f51df305b93de28dc397a247f6ffed84638",
+   "size": 15296
+  },
+  "img/library/smart-home/wifi-access-point.webp": {
+   "sha256": "b332a43155267e23bd9cfb41a0e06b9d0c7c89b788f9dc4c291e403a89c09ddc",
+   "size": 18628
+  },
+  "img/library/utilities/energy-meter.webp": {
+   "sha256": "b368c441ce2d10d25f2f5779a1eecc052c5147e9dd1f139e1f82ba5a0d69335b",
+   "size": 24966
+  },
+  "img/library/utilities/gas-meter.webp": {
+   "sha256": "51a88e80a8052bd36a35e7c4ba2bf95b2ca8d622964c5d9024a53f86a84734a7",
+   "size": 33858
+  },
+  "img/library/utilities/home-gateway.webp": {
+   "sha256": "7362f28e441a3c46083bc22f36997a4f31380b7c0dfe0ea67792667065f1792f",
+   "size": 17446
+  },
+  "img/library/utilities/home-server.webp": {
+   "sha256": "f547422fbe500dd02e14c05d507ac522c71427d55f575db56e0cf91b23780a96",
+   "size": 20252
+  },
+  "img/library/utilities/irrigation.webp": {
+   "sha256": "afa711597d31e9717f99e219d0a8e913f1a54fa8a2f07a053697bd4ec4b1005c",
+   "size": 24156
+  },
+  "img/library/utilities/mesh-wifi.webp": {
+   "sha256": "15c40a0f719780c76a08e33f8e93e56045d02ae0760f5c3e2ca97fb482458d5e",
+   "size": 23650
+  },
+  "img/library/utilities/power-clamp.webp": {
+   "sha256": "169bc7b6011fe6d3146936c05db54125e378f037d4126866a1b6301176f7bedf",
+   "size": 21606
+  },
+  "img/library/utilities/thumbs/energy-meter.webp": {
+   "sha256": "6c44dff00a67fd8b15c10d3ac8ce5f3587f6da5a57e1afb27966d848df111802",
+   "size": 15632
+  },
+  "img/library/utilities/thumbs/gas-meter.webp": {
+   "sha256": "608063fe609a02c907956642d9469320358ebbca2b081207596e7eb1b6b5cbfb",
+   "size": 21286
+  },
+  "img/library/utilities/thumbs/home-gateway.webp": {
+   "sha256": "d33d6607093c97bb1e1acf9c682d6ba53d118e0d52ac29935d0f84e1ba8b6aff",
+   "size": 11472
+  },
+  "img/library/utilities/thumbs/home-server.webp": {
+   "sha256": "1602a34236729c8eb3db175fd8746e3a0bfae84e02688bda295a9973005c35bc",
+   "size": 12990
+  },
+  "img/library/utilities/thumbs/irrigation.webp": {
+   "sha256": "bce0ea733b27acdc9bdeac79629f83a3a23c577adb11943fa2a027712c2a9af3",
+   "size": 15738
+  },
+  "img/library/utilities/thumbs/mesh-wifi.webp": {
+   "sha256": "2e9ac4823bf72de941716709c5681bf3ab62191866b6ef08feee0aee3b03ad7b",
+   "size": 14856
+  },
+  "img/library/utilities/thumbs/power-clamp.webp": {
+   "sha256": "3abdc22edfa8540aa3346cb73cbed07595f540597394de2ec018d2172b9fc6a4",
+   "size": 13544
+  },
+  "img/library/utilities/thumbs/ups-compact.webp": {
+   "sha256": "112ee190d0cfff27c41cabb274acb7f15907358073ee4bc181b147ec5c72579d",
+   "size": 10908
+  },
+  "img/library/utilities/thumbs/water-meter.webp": {
+   "sha256": "4172197e6e26a2546a06aa9f4b118c175f91f45d21763a0afcc1e149477d673a",
+   "size": 15084
+  },
+  "img/library/utilities/thumbs/water-valve.webp": {
+   "sha256": "e83c86a0db135046b618ebc952c9edd1dee0466c71542012891f85974a0d5c96",
+   "size": 18584
+  },
+  "img/library/utilities/thumbs/wifi-router.webp": {
+   "sha256": "3d8a7776a2d216f82975d657a80f3c9fcc3c21fa6f3e19d6a4fe5fd2b1f06d45",
+   "size": 13174
+  },
+  "img/library/utilities/ups-compact.webp": {
+   "sha256": "95285243ee415b0d216aab51c8b4ec6318e1281594cb06ae42d1539a2be82f38",
+   "size": 17254
+  },
+  "img/library/utilities/water-meter.webp": {
+   "sha256": "9f14b85136a5fc8e83be3eaa971004c799ced43691a63ddd3adb72bb17b475ed",
+   "size": 23690
+  },
+  "img/library/utilities/water-valve.webp": {
+   "sha256": "b14f9de75e6d1dd05aed046c336b9dc08cc695d36180bfdd266a942550d2cbe5",
+   "size": 29694
+  },
+  "img/library/utilities/wifi-router.webp": {
+   "sha256": "7860b5e29c02dfc55336fb3712bf6611d65cacb26a7c7dfa865fe59db28c983b",
+   "size": 20540
+  },
+  "img/library/weather/air-quality.webp": {
+   "sha256": "03bc0afda52236c874ea5ad6dbe45c17c841c74640b0b4f57372451075400c51",
+   "size": 9068
+  },
+  "img/library/weather/ambient-light.webp": {
+   "sha256": "942d3ddf20504b5cb9af2dd7a53ef02a86a371ac89852907ce23f11966ffce8b",
+   "size": 7108
+  },
+  "img/library/weather/anemometer.webp": {
+   "sha256": "0560df0579c856c77770600870058f560fae89560a790a785566772e837800a2",
+   "size": 9018
+  },
+  "img/library/weather/barometer.webp": {
+   "sha256": "6ea5787a342a45c7a01099c153f814e16d256d5e2e9a8b1df1f6d78a63f78bbf",
+   "size": 11366
+  },
+  "img/library/weather/co2.webp": {
+   "sha256": "c414803276c2130996235bc70adf0eb02b99d4e50e0b8a1ac381a4f386d975bc",
+   "size": 9222
+  },
+  "img/library/weather/frost.webp": {
+   "sha256": "b7e8de0228c56bee3305802aff660b53b161d00698a2d8eb788b4d7f3d5fc426",
+   "size": 6652
+  },
+  "img/library/weather/humidity.webp": {
+   "sha256": "28be5b6cc4db2fccdaef12001a4566758686d63d7f05163ddf6c118fcda30c66",
+   "size": 6116
+  },
+  "img/library/weather/outdoor-air-quality.webp": {
+   "sha256": "22a503aeeb1011ffad022ac8ff23718b8cb3d3c7f50bf2f2be7d58054ba608ed",
+   "size": 9748
+  },
+  "img/library/weather/pm25.webp": {
+   "sha256": "56beef67e09e132a04ab892de0ffdd4bab1769891c61ad061a3124b870ccc9ce",
+   "size": 8984
+  },
+  "img/library/weather/probe-temperature.webp": {
+   "sha256": "dbebc66ac4f9e3e34c63e1e5775c11324d998a7b85196b1b2fdc407846b4bd42",
+   "size": 9524
+  },
+  "img/library/weather/radar.webp": {
+   "sha256": "fcee46ba5bd864fc83a1a889c46eca6ad4822dcaa00b22d954e6aff409c41be1",
+   "size": 11148
+  },
+  "img/library/weather/rain-gauge.webp": {
+   "sha256": "516745583ec813a8ea0665a87c12cea7a34f1a30d4b8f6028065346a0df32d0f",
+   "size": 8530
+  },
+  "img/library/weather/rain-sensor.webp": {
+   "sha256": "b9f66e49304b1f8f4396fd9cce76f54d1982ed992bc3adca78decb0d8285ee30",
+   "size": 9052
+  },
+  "img/library/weather/soil-moisture.webp": {
+   "sha256": "4962a3d2d47e672ea3ae160b2a611dbf329229f303988b590b4904a2e576f1fc",
+   "size": 7952
+  },
+  "img/library/weather/soil-water.webp": {
+   "sha256": "46e18d60c182d2b4b4970ed25c5416e3dab04374eb779e49fa418d66b42cbd90",
+   "size": 9758
+  },
+  "img/library/weather/solar-radiation.webp": {
+   "sha256": "dae144a974d61625b896fea71577ca825ab57293a96dca79d58bb31e94fe2c6e",
+   "size": 9752
+  },
+  "img/library/weather/sunlight.webp": {
+   "sha256": "9f095628bccebccfd0186e9d779be55dcdb7689c5194e55c2c1286b72df5d5ca",
+   "size": 8586
+  },
+  "img/library/weather/temp-humidity.webp": {
+   "sha256": "2f80479ea5ef45553ddac82039c44700134762b8a3f57468882c91bce592e62c",
+   "size": 7870
+  },
+  "img/library/weather/temperature.webp": {
+   "sha256": "89a4064e69806ab4bafc799c62a11496b2b59404ca747222655948c498150b67",
+   "size": 6666
+  },
+  "img/library/weather/thumbs/air-quality.webp": {
+   "sha256": "53095dd3d83d9b297a80c7e718b6be0a07828e6d43e449dd5c9a50d7e5cdbb7a",
+   "size": 8050
+  },
+  "img/library/weather/thumbs/ambient-light.webp": {
+   "sha256": "eaf393f78f0ed7dbffbcef8d16354bcbc250694898f8ac443d3a40def4446dd2",
+   "size": 6324
+  },
+  "img/library/weather/thumbs/anemometer.webp": {
+   "sha256": "d2e4482c52eb011372b0b333c2ce4025779180d307f146614171162dafebccfb",
+   "size": 8214
+  },
+  "img/library/weather/thumbs/barometer.webp": {
+   "sha256": "541973c6a13b8199388fe4ae124d50e042ac8fb29153541bceb782165a98d58d",
+   "size": 9890
+  },
+  "img/library/weather/thumbs/co2.webp": {
+   "sha256": "5822133ec5c0269e3418527d6ced3811f5c3c1e98d2252597439729ab4a24652",
+   "size": 7882
+  },
+  "img/library/weather/thumbs/frost.webp": {
+   "sha256": "0c26b790f1ac556fe8a68197efdc6c9d885cae6d32e39a2c22bc4bca2fce8cb4",
+   "size": 5968
+  },
+  "img/library/weather/thumbs/humidity.webp": {
+   "sha256": "82bfa3e7a1fe2348c41a0ad1f73f708f68f99e3aa28d8f69ed39e504d0b7a10b",
+   "size": 5360
+  },
+  "img/library/weather/thumbs/outdoor-air-quality.webp": {
+   "sha256": "532ad45ab37500dac019d621ce678ba4674c130b944c3c2edfea06cf66d1d608",
+   "size": 8190
+  },
+  "img/library/weather/thumbs/pm25.webp": {
+   "sha256": "a2bb83d49de1cb4480adcb6c999ff9a7e5096c56a9e8184b8e5e7ad9a5234da1",
+   "size": 7720
+  },
+  "img/library/weather/thumbs/probe-temperature.webp": {
+   "sha256": "05f1beabb30d631f4c7f524ecdb6455c4820919e00b9828f37b6cb29d4b78cb3",
+   "size": 8662
+  },
+  "img/library/weather/thumbs/radar.webp": {
+   "sha256": "0570ab99e6d82ab14368100c3316b169666e70a1dcbaa69ac0d2bf1000cc1e63",
+   "size": 9518
+  },
+  "img/library/weather/thumbs/rain-gauge.webp": {
+   "sha256": "9715758185821fd4be1694b6573487143ae61cb58bc7c1dc2b966894c065f0d7",
+   "size": 7526
+  },
+  "img/library/weather/thumbs/rain-sensor.webp": {
+   "sha256": "d6fadad1f79b9ba5810ea5a8dea9b17e34a94eecbbdeb456dba1362370c0a425",
+   "size": 8102
+  },
+  "img/library/weather/thumbs/soil-moisture.webp": {
+   "sha256": "234f440a99978443116889dcd3906fa61e85e1637adb23e1a7fa94d1b088df31",
+   "size": 7136
+  },
+  "img/library/weather/thumbs/soil-water.webp": {
+   "sha256": "4bc0d87e0e68b6419880256222d00e5a06a950de18ce6a63e04772a8624d94e3",
+   "size": 8794
+  },
+  "img/library/weather/thumbs/solar-radiation.webp": {
+   "sha256": "f84bd47aa2e994cf3adc3a84bed2ab2dc6e08eee4a5698a0d6c83fde836094f3",
+   "size": 8188
+  },
+  "img/library/weather/thumbs/sunlight.webp": {
+   "sha256": "89f19f50649bcdac57d87aef906340c3b71b07d528f77fe6dd20e0d9a08eb709",
+   "size": 7586
+  },
+  "img/library/weather/thumbs/temp-humidity.webp": {
+   "sha256": "b5fa70e0ada1dabe04b4fae12669006b2b9ec52c87ac0af486f4b82a2ce19f08",
+   "size": 6756
+  },
+  "img/library/weather/thumbs/temperature.webp": {
+   "sha256": "1c7a7722563e4f60847786e9a9736d5565774043d681ad74ed913462979838e2",
+   "size": 5896
+  },
+  "img/library/weather/thumbs/voc.webp": {
+   "sha256": "c521c92cfceb2f796c21236505c4178fd6c711995cb492ea17103ac10fe0e824",
+   "size": 7482
+  },
+  "img/library/weather/thumbs/water-leak.webp": {
+   "sha256": "b9ed2e84a211a3b9437d1645d4d4fd9e1cd3e5abff67f63ef5d3627f6f1a49e8",
+   "size": 7186
+  },
+  "img/library/weather/thumbs/weather-hub.webp": {
+   "sha256": "689c410d25b74f95fcd64363a3981a70a99a48a0cc1ab59d6f348d71ce9aa5d2",
+   "size": 7244
+  },
+  "img/library/weather/thumbs/weather-station.webp": {
+   "sha256": "c38b4e60016e2608a70485fb766dab8bf1d988d03e02be4036f198853eafa891",
+   "size": 10368
+  },
+  "img/library/weather/thumbs/wind-vane.webp": {
+   "sha256": "44791383faab722a06f0a573d22952d8311fa5c1db2ea30f944ad6c4da89bc3a",
+   "size": 7384
+  },
+  "img/library/weather/voc.webp": {
+   "sha256": "1f4f7e6b16ef4c08f96da6d82f58ac0958b099c0c910a318d4d54e85028adebd",
+   "size": 8652
+  },
+  "img/library/weather/water-leak.webp": {
+   "sha256": "d406353ab2693ca5004d7892ed2149713c25a8336212985063f35c0491507516",
+   "size": 8164
+  },
+  "img/library/weather/weather-hub.webp": {
+   "sha256": "b445053dd7078780fb2af8e22663ec48933d913fb96c5b7764ceeb04e9d42f5a",
+   "size": 8110
+  },
+  "img/library/weather/weather-station.webp": {
+   "sha256": "c17c6e268c65066a38182d24891d30505a822d19c4adf50a4b6294968e8c4d9b",
+   "size": 11422
+  },
+  "img/library/weather/wind-vane.webp": {
+   "sha256": "f0d33bfb4649625fab2980a7b7565ddb4a8c5f6263a3bab2a7d07bbc4c237299",
+   "size": 8054
+  },
+  "img/photos/fire.jpg": {
+   "sha256": "a86c510bb77b95456bbf16e547decf96b27c9baf1c88e372be041bfb6d42b1bd",
+   "size": 51212
+  },
+  "img/photos/house-night.jpg": {
+   "sha256": "edb95d1b20136df6f3ae2f603e79a75ec6b4e481725d38c8990a3d393640aa02",
+   "size": 158431
+  },
+  "img/photos/room-living.jpg": {
+   "sha256": "7de24ac0df45fa99647e7dd115ad720ea6db03a2571b571be891068b845d9a42",
+   "size": 189987
+  },
+  "img/scenes/bathroom.jpg": {
+   "sha256": "9e910fd76aeb79d2072c072077888c7d413cb89ee2813bd4a97eac4f5fb789f7",
+   "size": 38428
+  },
+  "img/scenes/bedroom.jpg": {
+   "sha256": "61fcf6eee457b69700fda3dba0ef56bc6b7ee62b7dfe58ae3c7cd898342b2714",
+   "size": 24858
+  },
+  "img/scenes/fireplace.jpg": {
+   "sha256": "1e2e0a22c084e8f2652e6be44382ae79bf071049a0b9595b2f0384e8fd39e619",
+   "size": 23193
+  },
+  "img/scenes/garden.jpg": {
+   "sha256": "aa9d24a9f7312e94015bf8246e0b9d5cc1aa635394136b7f98905157142aa4ff",
+   "size": 22552
+  },
+  "img/scenes/house.jpg": {
+   "sha256": "e8e20e44f1f31e35ca27a2e64529bee1588c3db98529eafb5d1bcf6c2ee95ac7",
+   "size": 27588
+  },
+  "img/scenes/kitchen.jpg": {
+   "sha256": "43e73f2056a18804bd3fe9d49a4fd4f7f6721821e9bef65dcd85028f1e63ff1b",
+   "size": 29246
+  },
+  "img/scenes/lights.jpg": {
+   "sha256": "a98217a5878afbce21c781492ba7893002a8df8c191a117e2307aedb8225855b",
+   "size": 72515
+  },
+  "img/scenes/living.jpg": {
+   "sha256": "a4a37641c0297869fdbf1f9579189bb98c30bafe7e352ba1735130c8070990d9",
+   "size": 60422
+  },
+  "img/scenes/office.jpg": {
+   "sha256": "05baf6c24fd5cc6adbad2768047227579c84793f1d33299cada82bb7a2be7d85",
+   "size": 42658
+  },
+  "popups/bedroom.iniqdash-popup.json": {
+   "sha256": "bfcec8cfe8165d4ca6e9139c241b960a04543f5b637508b7a4c4b239accd9003",
+   "size": 695
+  },
+  "popups/kitchen.iniqdash-popup.json": {
+   "sha256": "262fdf44b407f6c9bd5d26d4edc7bb2262f61f084cdfe763fa77526433cbfe3f",
+   "size": 901
+  },
+  "popups/living-room.iniqdash-popup.json": {
+   "sha256": "e4b7a555407327e185bd721a8f46d57ec928bfe20295c93e4c7c618fec131b23",
+   "size": 1277
+  },
+  "popups/security.iniqdash-popup.json": {
+   "sha256": "2645b3b5b3c0b9c69f9f2f7a70bf47db5fc75a6444f77b39d5a713fe1b2e6eae",
+   "size": 839
+  },
+  "widgets/examples/air-fryer.json": {
+   "sha256": "5174ceb27c1204008a4e339bba315b5a2f162f1d0a87d53abfcb133a69586fcf",
+   "size": 18089
+  },
+  "widgets/examples/alarm.json": {
+   "sha256": "4d8568789e2f6d576a36b998ed183ebfa8f637cb5ffa5596331fc06bbe0c11fd",
+   "size": 10803
+  },
+  "widgets/examples/battery.json": {
+   "sha256": "81085fcf7d6791cf4ecd4fbee46ec20efb9e26f06c8500e9b25ad8ef1b7d5175",
+   "size": 7653
+  },
+  "widgets/examples/button.json": {
+   "sha256": "9bedbcbb2f6be435d3146364e96bc9f128818e090d2b8159d24aea208400cc60",
+   "size": 6436
+  },
+  "widgets/examples/ceiling-fan.json": {
+   "sha256": "87ceb065797d0d93a82e1d144a90f4472283b39025943cd9919f70c0a57214bd",
+   "size": 14809
+  },
+  "widgets/examples/climate-card.json": {
+   "sha256": "5e6d937fcc4b2f1a5a222aeaae87f39f07df2f28513eede25b9308035dcd03b5",
+   "size": 11028
+  },
+  "widgets/examples/clock.json": {
+   "sha256": "b4982288282cffd903a2ee3acabaf62713fe117f37b6d97cb382551d698f473a",
+   "size": 4550
+  },
+  "widgets/examples/coffee-machine.json": {
+   "sha256": "949d8886e8a6a79d050eba2ecb79bd4079abe82d30e35f46dba5fb1f528ab357",
+   "size": 18434
+  },
+  "widgets/examples/contact.json": {
+   "sha256": "d60e2f59365f0cb999c405a4a1a74ffeb85f7fcd398981cf1fb1c109c490236c",
+   "size": 9596
+  },
+  "widgets/examples/cover.json": {
+   "sha256": "aff52221119badf93ca4169711b1d31544c8f2a741b880319017cb10a1c41d56",
+   "size": 10014
+  },
+  "widgets/examples/dishwasher.json": {
+   "sha256": "eee4dc6ecd92155796103dc2f846e774ab0190da64f4e7d921a12653a68e6a33",
+   "size": 19319
+  },
+  "widgets/examples/energy.json": {
+   "sha256": "6125d0570a1ca9a53d9ab29e1e0352ddccfbc47ecc65e800337a0b13886b3d8d",
+   "size": 6955
+  },
+  "widgets/examples/ev-charger.json": {
+   "sha256": "fc57ce2b9f10af25126606569e3486297d342e2702fb9d587186663ff2adbef2",
+   "size": 7538
+  },
+  "widgets/examples/fan.json": {
+   "sha256": "6305586328ab3347cc65c8b5dd9d995ca3c0ebb47f0c15eb8a3d3ba75c685765",
+   "size": 7997
+  },
+  "widgets/examples/forecast.json": {
+   "sha256": "6f670410571e798ae9937e8ac179686bf65d70bdaafd4250cd4a3d463e39ac30",
+   "size": 22469
+  },
+  "widgets/examples/home-battery.json": {
+   "sha256": "03efbc271e902fb21e80dfdbe0a588179ceb4ae1de64a4b02ea832939a978035",
+   "size": 7883
+  },
+  "widgets/examples/humidifier.json": {
+   "sha256": "8a26681cfb7ac4cc94d06aff5b14739967dbcef061711437504f9efd9fc9805d",
+   "size": 7607
+  },
+  "widgets/examples/light.json": {
+   "sha256": "29e918287f2faca6b384e16c20257138619ff5b8f150a2b223fe91ebbb825cd8",
+   "size": 7812
+  },
+  "widgets/examples/lock.json": {
+   "sha256": "ee17bc749afe63621538d32211fd51db06b0223f2e44727bcac7d28b35ac42ac",
+   "size": 9312
+  },
+  "widgets/examples/media.json": {
+   "sha256": "244daf985bec56fac23c9fcf8edc27da1e29abf6f70899bce415d0e0d72e9073",
+   "size": 9921
+  },
+  "widgets/examples/motion.json": {
+   "sha256": "529de8a9c871d54ab68c8a87c4177b221940311b0b3da3f044f7e5fa1627c895",
+   "size": 9333
+  },
+  "widgets/examples/number.json": {
+   "sha256": "74e667016ec6df236e8235c311a87d723932a9118198896a0c40e9029801bc89",
+   "size": 6807
+  },
+  "widgets/examples/person.json": {
+   "sha256": "470846b6c32688ec0523af0c741b92d2d376a182615ef70b8f91f19d77fb28bd",
+   "size": 10237
+  },
+  "widgets/examples/robot-vacuum.json": {
+   "sha256": "3a0a144879f452ad99142e36587043b4e54c4e1d2ed4ff7f44d0e49414b1544b",
+   "size": 17234
+  },
+  "widgets/examples/room.json": {
+   "sha256": "26560985a0b0fbafc7b630dc59a04fbc43fb4689aa40251a0b53e5613b059a4b",
+   "size": 14112
+  },
+  "widgets/examples/scene.json": {
+   "sha256": "254e4054c0c0a6023f6c47fec3523c6fe9b36b5f129df384dc4647e7c8655be9",
+   "size": 6432
+  },
+  "widgets/examples/sensor.json": {
+   "sha256": "21fc363e2d66f9ab7a4714313edf6b32571ead0457c454b9ed9640b12ce4eb04",
+   "size": 6701
+  },
+  "widgets/examples/solar.json": {
+   "sha256": "20fc345ce646fde3a356fb66fa8e3fc8a9f128c128ce4485d26c307f449020a9",
+   "size": 6968
+  },
+  "widgets/examples/sun.json": {
+   "sha256": "5cef062f2617d1d5ff8deb2b585e70030bf9d630cf1eadc6d7d419ec16629c3b",
+   "size": 7106
+  },
+  "widgets/examples/switch.json": {
+   "sha256": "3405a2c98ee3fe3cbe87c9a5401c9ea4f36904b9cb1cbd7fd9c4d2a8e0732459",
+   "size": 7498
+  },
+  "widgets/examples/thermostat.json": {
+   "sha256": "3051758c04beaa0a8045d17b127c138ebf634f7ef05dfed198631f1ef84d5074",
+   "size": 15086
+  },
+  "widgets/examples/timer.json": {
+   "sha256": "174a89b039a3ce77edd5869919f78c2d45ad017970c4c732209a68279c1cb195",
+   "size": 9812
+  },
+  "widgets/examples/tumble-dryer.json": {
+   "sha256": "5547023fa72012c05e34b84d79666ff3141db282f90888bc16b602f8e1b387f9",
+   "size": 18617
+  },
+  "widgets/examples/update.json": {
+   "sha256": "de5222a2769f880534f5e96ac79373c10f520ad676f9755b5068a21586213b1f",
+   "size": 9777
+  },
+  "widgets/examples/washing-machine.json": {
+   "sha256": "54c1ca272d5d1e340cbe754e3e1d3464914c104287be1f76ea44c512bdd49b82",
+   "size": 19721
+  },
+  "widgets/examples/weather.json": {
+   "sha256": "0e32e65598fe549935fd95e2f39e7cc9d7d1b099b981b708c033711d35aeaa8b",
+   "size": 13476
+  }
+ }
+}
